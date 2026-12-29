@@ -27,6 +27,9 @@ function make(s,a,index){
  md('wang','王方宇《八大山人书画的赝本》图版追查',s.intro.wang+'\n\n'+table('资料定位|对照对象|依据|核查说明',s.cases.map(([id,targets,where,result,text,ref,url])=>[url?link(where,url):where,each(targets,obj),note(id)+' '+source(ref),result+'。'+text]))+'\n'+s.tail.wang)
  for(let r of s.seals){obj(r[1]);ok(refs.has(r[7])||objects.has(r[7]),r[7]);ok(/^https:/.test(r[9]),r[9])}
  csv('seal_marks','记录号|对象|纪年层级|位置或题首|组内顺序|印文或花押|形制|出处|核对限制|图文链接',s.seals)
+ ok(s.collation.length===9&&unique(s.collation,0),'九开比对缺项')
+ for(let [i,sig,name] of s.collation)ok(s.seals.some(r=>r[1]==='D0256'&&r[3]===i+' '+sig&&r[5]===name),'九开印文不合 '+i)
+ csv('liu_album','保利614开次|释款|钤印|佳士得1938候选开次|额外限制|如何区分',s.collation)
  csv('seal_types','图示号|印名或类型|形制|尺寸厘米|文献原起年|文献原止年|状态与修订|出处|图版',s.type)
  md('seals','分期用印对照与钟银兰研究',s.intro.seals+'\n\n'+table('图示|印名与形制|厘米|原列年代|适用限制',s.type.map(([id,t,f,size,y,z,c,ref,url])=>[link(id,url),t+' '+f,size||'未录',y?(y===z?y:y+'–'+z):'实物',c]))+'\n'+s.tail.seals)
  for(let r of s.pairs){obj(r[1]);obj(r[2]);each(r[8],source);each(r[9],note);ok(r[6].startsWith('https:')&&r[7].startsWith('https:'),r[0])}
