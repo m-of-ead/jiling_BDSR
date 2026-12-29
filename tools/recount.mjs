@@ -4,9 +4,9 @@ import {createHash} from 'node:crypto'
 import {fileURLToPath} from 'node:url'
 process.chdir(fileURLToPath(new URL('../',import.meta.url)))
 const read=key=>JSON.parse(readFileSync('data/json/'+key+'.json','utf8'))
-const input={works:read('works'),sales:read('auctions'),links:read('relationships'),images:read('images'),parts:read('components'),redirects:read('redirects'),history:read('market_works'),mparts:read('market_components')}
+const input={works:read('works'),sales:read('auctions'),links:read('relationships'),images:read('images'),parts:read('components'),redirects:read('redirects'),history:read('market_works'),mparts:read('market_components'),review:read('taipei_review'),leads3:read('review_queue_v3')}
 const benchmarks=read('market_benchmarks')
-const validate=({works,sales,parts,images,links,redirects,history,mparts})=>{
+const validate=({works,sales,parts,images,links,redirects,history,mparts,review,leads3})=>{
  const all=[...works,...sales],ids=new Set(all.map(x=>x.id)),wids=new Set(works.map(x=>x.id))
  const check=(b,m)=>{if(!b)throw new Error(m)}
  const unique=(list,fn,m)=>{let keys=list.map(fn);check(new Set(keys).size===keys.length,m)}
@@ -38,6 +38,16 @@ const validate=({works,sales,parts,images,links,redirects,history,mparts})=>{
  for(let x of parts)check(wids.has(x.parent_id)&&url(x.source_url),'分件主记录不存在 '+x.parent_id)
  for(let x of links)check(ids.has(x.from_id)&&ids.has(x.to_id)&&url(x.evidence_url),'关联错误 '+x.group_id)
  for(let x of images)check((!x.record_id||ids.has(x.record_id))&&url(x.source_url),'图版来源或关联错误 '+x.caption)
+ unique(review,x=>x.id,'台北审查编号重复')
+ unique(leads3,x=>x.id,'查漏编号重复')
+ const flagged=new Set(['明确质疑','鉴定意见分歧','同形异本待比'])
+ for(let x of review){
+   const w=works.find(y=>y.id===x.id)
+   check(w&&w.institution==='台北故宫博物院'&&w.accession===x.accession&&w.source_url===x.source_url&&w.title===x.title,'台北审查与原目不符 '+x.id)
+   check(x.identification&&x.evidence&&x.recommendation&&[x.reference_1,x.reference_2].every(s=>!s||url(s)),'台北审查缺证据 '+x.id)
+   check(flagged.has(x.status)===(w.attribution==='存疑'),'争议标记不同步 '+x.id)
+ }
+ for(let x of leads3)check(!ids.has(x.id)&&url(x.source_url)&&x.type&&x.title,'待核线索已转正或缺出处 '+x.id)
  const stored=images.filter(x=>x.file)
  unique(stored,x=>x.file,'文件路径重复')
  unique(stored,x=>x.git_blob_sha,'图版内容重复')
@@ -47,10 +57,10 @@ const validate=({works,sales,parts,images,links,redirects,history,mparts})=>{
  }
  return {records:all.length,previews:stored.length}
 }
-const summarize=({works,sales,images,parts,links,redirects,history,mparts})=>{
+const summarize=({works,sales,images,parts,links,redirects,history,mparts,review,leads3})=>{
 const uniq=xs=>[...new Set(xs)], count=(xs,k,v)=>xs.filter(x=>x[k]===v).length;
 function group(xs,keys){let a={};for(let o of xs){let vals=keys.map(k=>o[k]),t=JSON.stringify(vals);(a[t]??=[]).push(o)}return Object.values(a).map(rows=>[Object.fromEntries(keys.map(k=>[k,rows[0][k]])),rows])}
-function geo(ks){return group(works,ks).map(([k,r])=>({...k,records:r.length,vol9:count(r,'coverage','第九卷'),additional:count(r,'coverage','补充著录'),to_compare:count(r,'coverage','待比对'),historical:count(r,'coverage','历史或权属待核'),image_metadata:count(r,'coverage','待馆核'),accession_known:r.filter(x=>x.accession).length,with_image:r.filter(x=>x.image_url).length,with_file:r.filter(x=>x.preview).length,combined:count(r,'attribution','合创'),attributed:count(r,'attribution','传款')})).sort((a,b)=>b.records-a.records||b.vol9-a.vol9)}
+function geo(ks){return group(works,ks).map(([k,r])=>({...k,records:r.length,vol9:count(r,'coverage','第九卷'),additional:count(r,'coverage','补充著录'),to_compare:count(r,'coverage','待比对'),historical:count(r,'coverage','历史或权属待核'),image_metadata:count(r,'coverage','待馆核'),accession_known:r.filter(x=>x.accession).length,with_image:r.filter(x=>x.image_url).length,with_file:r.filter(x=>x.preview).length,combined:count(r,'attribution','合创'),attributed:count(r,'attribution','传款'),disputed:count(r,'attribution','存疑')})).sort((a,b)=>b.records-a.records||b.vol9-a.vol9)}
 function market(ks){return group(sales,ks).map(([k,r])=>{let p=r.filter(o=>o.price!=null&&o.status==='成交').sort((a,b)=>a.price-b.price),l=p.length;let same=ks.includes('price_type');let m={...k,events:r.length,sold:count(r,'status','成交'),priced:l,reported_cny_only:r.filter(x=>x.reported_cny&&!x.price).length,unsold:count(r,'status','流拍'),withdrawn:count(r,'status','撤拍'),undisclosed:count(r,'status','未公开'),unverified:count(r,'status','待核')};if(same)Object.assign(m,{amount_sum:l?p.reduce((v,o)=>v+o.price,0):null,median:l?(p[Math.floor((l-1)/2)].price+p[Math.floor(l/2)].price)/2:null,high_price:p.at(-1)?.price??null,top_event:p.at(-1)?.id||'',top_title:p.at(-1)?.title||''});return m}).sort((a,b)=>ks.includes('year')?a.year-b.year||a.currency.localeCompare(b.currency):b.events-a.events)}
 let base=works.filter(x=>x.coverage==='第九卷'),locations=geo(['country','city','institution']), countries=geo(['country']), cities=geo(['country','city']), currency=market(['currency']),prices=market(['currency','price_type','attribution']).filter(x=>x.priced),years=market(['year','currency']),houses=market(['house','currency'])
 let stats={as_of:'2026-12-29',catalogue_records:works.length,volume_9:base.length,vol9_institutions:uniq(base.map(w=>w.institution)).length,vol9_cities:uniq(base.map(w=>w.city)).length,vol9_countries:uniq(base.map(w=>w.country)).length,institutions:locations.length,cities:cities.length,countries:countries.length,with_accession:works.filter(x=>x.accession).length,works_by_scope:Object.fromEntries(group(works,['coverage']).map(([k,r])=>[k.coverage,r.length])),works_by_attribution:Object.fromEntries(group(works,['attribution']).map(([k,r])=>[k.attribution,r.length])),auction_records:sales.length,auction_houses:uniq(sales.map(o=>o.house)).length,year_range:[sales[0].year,sales.at(-1).year],sale_status:Object.fromEntries(group(sales,['status']).map(([k,r])=>[k.status,r.length])),auction_attribution:Object.fromEntries(group(sales,['attribution']).map(([k,r])=>[k.attribution,r.length])),priced:sales.filter(x=>x.price).length,reported_cny_only:sales.filter(x=>x.reported_cny&&!x.price).length,hammer:sales.filter(x=>x.hammer).length,media_records:images.length,preview_files:images.filter(x=>x.file).length,matched_files:images.filter(x=>x.file&&x.record_id).length,objects_with_file:works.filter(x=>x.preview).length,lots_with_file:sales.filter(x=>x.preview).length,works_with_img:works.filter(x=>x.image_url).length,lots_with_img:sales.filter(x=>x.image_url).length,links:links.length,groups:uniq(links.map(x=>x.group_id)).length,parts:parts.length}
@@ -64,7 +74,7 @@ stats.with_creation_date=works.filter(x=>x.date).length;
 stats.with_format=works.filter(x=>x.format).length;
 stats.component_parents=uniq(parts.map(x=>x.parent_id)).length;
 stats.redirects=redirects.length;
-stats.market_case_studies=history.length;stats.market_component_records=mparts.length;
+stats.taipei_review=Object.fromEntries(group(review,['status']).map(([k,r])=>[k.status,r.length]));stats.review_queue_v3=leads3.length;stats.market_case_studies=history.length;stats.market_component_records=mparts.length;
 stats.known_lot_numbers=sales.filter(x=>x.lot).length;
 stats.exact_sale_dates=sales.filter(x=>x.sale_date.length===10).length;
 stats.city_inferred=sales.filter(x=>x.city_evidence==='推定待核').length;
@@ -73,6 +83,14 @@ return {stats,locations,countries,cities,currency,prices,years,houses,by_year_pr
 }
 const csv=(rows,fields=Object.keys(rows[0]))=>{if(typeof fields==='string')fields=fields.split(' ');let escape=x=>{let v=String(x??'');if(/^[+=@]/.test(v))v="'"+v;return /[",\r\n]/.test(v)?'"'+v.replaceAll('"','""')+'"':v};return '\uFEFF'+fields.join(',')+'\n'+rows.map(r=>fields.map(k=>escape(r[k])).join(',')).join('\n')+'\n'}
 const columns={
+  "disputed":"作者存疑或异本待比",
+  "credited_to":"馆方著录作者",
+  "type":"暂不计入主表的原因",
+  "identification":"版本识别",
+  "evidence_basis":"证据性质",
+  "recommendation":"引用建议",
+  "reference_1":"参考一",
+  "reference_2":"参考二",
 "leaf":"拍品图录序号","seal":"印文线索",
 "part_id":"分件编号",
 "scope_note":"核对说明",
@@ -181,6 +199,8 @@ function write(path,rows,sort,opts={}){let cols=sort?sort.split(' '):Object.keys
 write('data/works',D.works,'id title country city institution accession date format dimensions coverage attribution other_title catalogue_ref candidates source_type source_url note subject_hint image_count preview image_url')
 write('data/auctions',D.sales,'id title sale_date year house city sale lot currency price price_type hammer low high reported_cny status attribution creation_date format dimensions group_id source_type source_url note city_evidence subject_hint image_count preview image_url')
 write('data/images',D.images)
+write('data/taipei_review',D.review,null,{status:'复核结论',evidence:'鉴定意见及限制',source_url:'馆方原目'})
+write('data/review_queue_v3',D.leads3,null,{city:'文献所涉城市',institution:'文献所涉藏所或出借人',country:'文献所涉国家或地区'})
 write('data/relationships',D.links)
 write('data/components',D.parts)
 write('data/redirects',D.redirects)
@@ -188,7 +208,7 @@ write('data/market_works',D.history)
 write('data/market_components',D.mparts)
 write('data/market_benchmarks',B,null,{currency:'报道币种'})
 for(let [k,v] of Object.entries({by_institution:'locations',by_country:'countries',by_city:'cities',price_by_basis:'prices',auction_by_currency:'currency',auction_by_year:'years',auction_by_house:'houses',price_by_year:'by_year_price',auction_by_city:'by_city_market',catalogue_sources:'by_source',prices_ranked:'ranking'}))write('stats/'+k,R[v])
-for(let [k,v] of Object.entries({works:D.works,auctions:D.sales,images:D.images,components:D.parts,redirects:D.redirects,market_works:D.history,market_components:D.mparts,relationships:D.links,market_benchmarks:B})) files['data/json/'+k+'.json']='[\n'+v.map(x=>JSON.stringify(x)).join(',\n')+'\n]\n'
+for(let [k,v] of Object.entries({works:D.works,auctions:D.sales,images:D.images,components:D.parts,redirects:D.redirects,market_works:D.history,market_components:D.mparts,taipei_review:D.review,review_queue_v3:D.leads3,relationships:D.links,market_benchmarks:B})) files['data/json/'+k+'.json']='[\n'+v.map(x=>JSON.stringify(x)).join(',\n')+'\n]\n'
 let {ranking,...summary}=R;files['stats/summary.json']=JSON.stringify(summary,null,2)+'\n'
 return files}
 const verification=validate(input)

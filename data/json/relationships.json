@@ -18,5 +18,6 @@
 {"group_id":"QL","from_id":"I0101","to_id":"I0102","relation":"报道指同件","evidence_url":"https://collection.sina.com.cn/auction/pcdt/20130923/0748127969.shtml?from=wap","notes":"参看后场拍卖来源或报道。"},
 {"group_id":"HM","from_id":"I0011","to_id":"I0028","relation":"疑似重拍","evidence_url":"https://www.christies.com/zh/lot/lot-5380438","notes":"题名、尺寸相近，仍待对印。"},
 {"group_id":"KQ","from_id":"I0053","to_id":"I0059","relation":"疑似重拍","evidence_url":"https://www.christies.com/zh/lot/lot-6484946","notes":"题名、尺寸相近，仍待对印。"},
-{"group_id":"SS","from_id":"I0086","to_id":"I0098","relation":"报道指同件","evidence_url":"https://cn.thevalue.com/articles/bonhams-sothebys-poly-hong-kong-chinese-painting-results-2018","notes":"2018年报道列出纽约旧拍号。"}
+{"group_id":"SS","from_id":"I0086","to_id":"I0098","relation":"报道指同件","evidence_url":"https://cn.thevalue.com/articles/bonhams-sothebys-poly-hong-kong-chinese-painting-results-2018","notes":"2018年报道列出纽约旧拍号。"},
+{"group_id":"LZS","from_id":"I0002","to_id":"I0077","relation":"同件重拍","evidence_url":"https://www.sothebys.com/en/buy/auction/2023/the-leshantang-collection-treasures-of-chinese-art-from-the-tsai-i-ming-collection/zhu-da-bada-shanren-lin-zhaoshus-poem-in-running","notes":"苏富比2023年拍品133明确列出纽约佳士得1998年9月15日拍品101。两录高度差1厘米，保留各次原值。"}
 ]

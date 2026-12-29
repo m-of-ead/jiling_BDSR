@@ -1,25 +1,26 @@
 {
   "stats": {
     "as_of": "2026-12-29",
-    "catalogue_records": 391,
+    "catalogue_records": 405,
     "volume_9": 235,
     "vol9_institutions": 65,
     "vol9_cities": 49,
     "vol9_countries": 9,
-    "institutions": 87,
-    "cities": 63,
+    "institutions": 95,
+    "cities": 69,
     "countries": 11,
-    "with_accession": 114,
+    "with_accession": 118,
     "works_by_scope": {
       "第九卷": 235,
-      "补充著录": 108,
-      "待比对": 33,
-      "历史或权属待核": 8,
+      "补充著录": 117,
+      "待比对": 35,
+      "历史或权属待核": 11,
       "待馆核": 7
     },
     "works_by_attribution": {
-      "本人": 380,
-      "合创": 9,
+      "本人": 388,
+      "合创": 10,
+      "存疑": 5,
       "传款": 2
     },
     "auction_records": 473,
@@ -44,23 +45,31 @@
     "priced": 307,
     "reported_cny_only": 8,
     "hammer": 17,
-    "media_records": 541,
+    "media_records": 547,
     "preview_files": 299,
     "matched_files": 276,
     "objects_with_file": 62,
     "lots_with_file": 7,
-    "works_with_img": 147,
+    "works_with_img": 153,
     "lots_with_img": 117,
-    "links": 20,
-    "groups": 14,
-    "parts": 108,
-    "with_dimensions": 168,
-    "with_creation_date": 117,
-    "with_format": 228,
-    "component_parents": 15,
+    "links": 21,
+    "groups": 15,
+    "parts": 112,
+    "with_dimensions": 171,
+    "with_creation_date": 122,
+    "with_format": 240,
+    "component_parents": 16,
     "redirects": 3,
-    "market_case_studies": 6,
-    "market_component_records": 17,
+    "taipei_review": {
+      "明确质疑": 1,
+      "证据较强": 1,
+      "同形异本待比": 3,
+      "仅据馆方归名": 4,
+      "鉴定意见分歧": 1
+    },
+    "review_queue_v3": 26,
+    "market_case_studies": 10,
+    "market_component_records": 26,
     "known_lot_numbers": 220,
     "exact_sale_dates": 441,
     "city_inferred": 170,
@@ -75,17 +84,18 @@
       "country": "中国",
       "city": "北京",
       "institution": "故宫博物院",
-      "records": 71,
+      "records": 72,
       "vol9": 36,
-      "additional": 12,
+      "additional": 13,
       "to_compare": 23,
       "historical": 0,
       "image_metadata": 0,
-      "accession_known": 40,
-      "with_image": 42,
+      "accession_known": 41,
+      "with_image": 43,
       "with_file": 32,
       "combined": 1,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -101,7 +111,8 @@
       "with_image": 18,
       "with_file": 6,
       "combined": 4,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -117,23 +128,25 @@
       "with_image": 1,
       "with_file": 1,
       "combined": 1,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
       "city": "南昌",
       "institution": "八大山人纪念馆",
-      "records": 22,
+      "records": 23,
       "vol9": 14,
       "additional": 7,
-      "to_compare": 1,
+      "to_compare": 2,
       "historical": 0,
       "image_metadata": 0,
       "accession_known": 0,
       "with_image": 13,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -149,7 +162,8 @@
       "with_image": 3,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -165,7 +179,8 @@
       "with_image": 4,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -181,7 +196,8 @@
       "with_image": 2,
       "with_file": 2,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 5
     },
     {
       "country": "中国",
@@ -197,7 +213,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -213,7 +230,8 @@
       "with_image": 8,
       "with_file": 8,
       "combined": 0,
-      "attributed": 1
+      "attributed": 1,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -229,7 +247,8 @@
       "with_image": 2,
       "with_file": 0,
       "combined": 1,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -245,7 +264,8 @@
       "with_image": 4,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -261,7 +281,8 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -277,7 +298,25 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
+    },
+    {
+      "country": "中国",
+      "city": "沈阳",
+      "institution": "沈阳故宫博物院",
+      "records": 6,
+      "vol9": 3,
+      "additional": 3,
+      "to_compare": 0,
+      "historical": 0,
+      "image_metadata": 0,
+      "accession_known": 0,
+      "with_image": 2,
+      "with_file": 0,
+      "combined": 1,
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -293,7 +332,8 @@
       "with_image": 4,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -309,7 +349,8 @@
       "with_image": 2,
       "with_file": 1,
       "combined": 1,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -325,7 +366,8 @@
       "with_image": 2,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -341,7 +383,8 @@
       "with_image": 2,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -357,23 +400,8 @@
       "with_image": 3,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
-    },
-    {
-      "country": "中国",
-      "city": "沈阳",
-      "institution": "沈阳故宫博物院",
-      "records": 4,
-      "vol9": 3,
-      "additional": 1,
-      "to_compare": 0,
-      "historical": 0,
-      "image_metadata": 0,
-      "accession_known": 0,
-      "with_image": 0,
-      "with_file": 0,
-      "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -389,7 +417,8 @@
       "with_image": 3,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -405,7 +434,8 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -421,7 +451,8 @@
       "with_image": 2,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -437,7 +468,8 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -453,7 +485,8 @@
       "with_image": 1,
       "with_file": 1,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -469,7 +502,8 @@
       "with_image": 2,
       "with_file": 0,
       "combined": 1,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "日本",
@@ -485,7 +519,25 @@
       "with_image": 1,
       "with_file": 1,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
+    },
+    {
+      "country": "美国",
+      "city": "波士顿",
+      "institution": "波士顿艺术博物馆",
+      "records": 3,
+      "vol9": 2,
+      "additional": 1,
+      "to_compare": 0,
+      "historical": 0,
+      "image_metadata": 0,
+      "accession_known": 0,
+      "with_image": 0,
+      "with_file": 0,
+      "combined": 0,
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -501,7 +553,8 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -517,7 +570,8 @@
       "with_image": 2,
       "with_file": 2,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -533,7 +587,8 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "日本",
@@ -549,7 +604,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "英国",
@@ -565,7 +621,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -581,7 +638,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -597,7 +655,8 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -613,7 +672,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -629,7 +689,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -645,23 +706,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
-    },
-    {
-      "country": "美国",
-      "city": "波士顿",
-      "institution": "波士顿艺术博物馆",
-      "records": 2,
-      "vol9": 2,
-      "additional": 0,
-      "to_compare": 0,
-      "historical": 0,
-      "image_metadata": 0,
-      "accession_known": 0,
-      "with_image": 0,
-      "with_file": 0,
-      "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -677,7 +723,8 @@
       "with_image": 2,
       "with_file": 2,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "瑞典",
@@ -693,7 +740,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -709,7 +757,8 @@
       "with_image": 2,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -725,7 +774,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -741,7 +791,8 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -757,7 +808,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -773,7 +825,25 @@
       "with_image": 1,
       "with_file": 1,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
+    },
+    {
+      "country": "中国",
+      "city": "青岛",
+      "institution": "青岛市博物馆",
+      "records": 2,
+      "vol9": 1,
+      "additional": 0,
+      "to_compare": 1,
+      "historical": 0,
+      "image_metadata": 0,
+      "accession_known": 0,
+      "with_image": 0,
+      "with_file": 0,
+      "combined": 0,
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -789,7 +859,8 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -805,7 +876,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -821,7 +893,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -837,7 +910,8 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "德国",
@@ -853,7 +927,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -869,7 +944,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "瑞士",
@@ -885,7 +961,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -901,7 +978,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "加拿大",
@@ -917,7 +995,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -933,7 +1012,8 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "日本",
@@ -949,7 +1029,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -965,7 +1046,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -981,7 +1063,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -997,7 +1080,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1013,7 +1097,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1029,7 +1114,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "加拿大",
@@ -1045,7 +1131,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -1061,23 +1148,8 @@
       "with_image": 1,
       "with_file": 1,
       "combined": 0,
-      "attributed": 0
-    },
-    {
-      "country": "中国",
-      "city": "青岛",
-      "institution": "青岛市博物馆",
-      "records": 1,
-      "vol9": 1,
-      "additional": 0,
-      "to_compare": 0,
-      "historical": 0,
-      "image_metadata": 0,
-      "accession_known": 0,
-      "with_image": 0,
-      "with_file": 0,
-      "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1093,7 +1165,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1109,7 +1182,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1125,7 +1199,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1141,7 +1216,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "澳大利亚",
@@ -1157,7 +1233,8 @@
       "with_image": 1,
       "with_file": 1,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1173,7 +1250,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1189,7 +1267,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1205,7 +1284,8 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1221,7 +1301,8 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1237,7 +1318,8 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1253,7 +1335,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1269,7 +1352,8 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 1
+      "attributed": 1,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1285,7 +1369,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1301,7 +1386,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1317,7 +1403,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "波兰",
@@ -1333,7 +1420,8 @@
       "with_image": 1,
       "with_file": 1,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -1349,7 +1437,8 @@
       "with_image": 1,
       "with_file": 1,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -1365,7 +1454,8 @@
       "with_image": 1,
       "with_file": 1,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -1381,7 +1471,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "日本",
@@ -1397,7 +1488,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "日本",
@@ -1413,7 +1505,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1429,7 +1522,8 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1445,7 +1539,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "法国",
@@ -1461,37 +1556,176 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
+    },
+    {
+      "country": "中国",
+      "city": "九江",
+      "institution": "修水县黄庭坚纪念馆",
+      "records": 1,
+      "vol9": 0,
+      "additional": 1,
+      "to_compare": 0,
+      "historical": 0,
+      "image_metadata": 0,
+      "accession_known": 0,
+      "with_image": 1,
+      "with_file": 0,
+      "combined": 0,
+      "attributed": 0,
+      "disputed": 0
+    },
+    {
+      "country": "中国",
+      "city": "佛山",
+      "institution": "佛山市博物馆",
+      "records": 1,
+      "vol9": 0,
+      "additional": 1,
+      "to_compare": 0,
+      "historical": 0,
+      "image_metadata": 0,
+      "accession_known": 0,
+      "with_image": 0,
+      "with_file": 0,
+      "combined": 0,
+      "attributed": 0,
+      "disputed": 0
+    },
+    {
+      "country": "中国",
+      "city": "北京",
+      "institution": "北京市文物商店",
+      "records": 1,
+      "vol9": 0,
+      "additional": 0,
+      "to_compare": 0,
+      "historical": 1,
+      "image_metadata": 0,
+      "accession_known": 0,
+      "with_image": 1,
+      "with_file": 0,
+      "combined": 0,
+      "attributed": 0,
+      "disputed": 0
+    },
+    {
+      "country": "中国",
+      "city": "上海",
+      "institution": "上海古籍书店",
+      "records": 1,
+      "vol9": 0,
+      "additional": 0,
+      "to_compare": 0,
+      "historical": 1,
+      "image_metadata": 0,
+      "accession_known": 0,
+      "with_image": 0,
+      "with_file": 0,
+      "combined": 0,
+      "attributed": 0,
+      "disputed": 0
+    },
+    {
+      "country": "中国",
+      "city": "常州",
+      "institution": "常州博物馆",
+      "records": 1,
+      "vol9": 0,
+      "additional": 0,
+      "to_compare": 0,
+      "historical": 1,
+      "image_metadata": 0,
+      "accession_known": 0,
+      "with_image": 0,
+      "with_file": 0,
+      "combined": 0,
+      "attributed": 0,
+      "disputed": 0
+    },
+    {
+      "country": "美国",
+      "city": "伊萨卡",
+      "institution": "康奈尔大学赫伯特·约翰逊美术馆",
+      "records": 1,
+      "vol9": 0,
+      "additional": 1,
+      "to_compare": 0,
+      "historical": 0,
+      "image_metadata": 0,
+      "accession_known": 1,
+      "with_image": 0,
+      "with_file": 0,
+      "combined": 0,
+      "attributed": 0,
+      "disputed": 0
+    },
+    {
+      "country": "英国",
+      "city": "牛津",
+      "institution": "牛津大学阿什莫林博物馆",
+      "records": 1,
+      "vol9": 0,
+      "additional": 1,
+      "to_compare": 0,
+      "historical": 0,
+      "image_metadata": 0,
+      "accession_known": 1,
+      "with_image": 1,
+      "with_file": 0,
+      "combined": 0,
+      "attributed": 0,
+      "disputed": 0
+    },
+    {
+      "country": "美国",
+      "city": "麦迪逊",
+      "institution": "威斯康星大学麦迪逊分校查森美术馆",
+      "records": 1,
+      "vol9": 0,
+      "additional": 1,
+      "to_compare": 0,
+      "historical": 0,
+      "image_metadata": 0,
+      "accession_known": 1,
+      "with_image": 0,
+      "with_file": 0,
+      "combined": 0,
+      "attributed": 0,
+      "disputed": 0
     }
   ],
   "countries": [
     {
       "country": "中国",
-      "records": 306,
+      "records": 316,
       "vol9": 187,
-      "additional": 79,
-      "to_compare": 33,
-      "historical": 7,
+      "additional": 84,
+      "to_compare": 35,
+      "historical": 10,
       "image_metadata": 0,
-      "accession_known": 52,
-      "with_image": 120,
+      "accession_known": 53,
+      "with_image": 125,
       "with_file": 41,
-      "combined": 8,
-      "attributed": 1
+      "combined": 9,
+      "attributed": 1,
+      "disputed": 5
     },
     {
       "country": "美国",
-      "records": 65,
+      "records": 68,
       "vol9": 36,
-      "additional": 23,
+      "additional": 26,
       "to_compare": 0,
       "historical": 1,
       "image_metadata": 5,
-      "accession_known": 57,
+      "accession_known": 59,
       "with_image": 24,
       "with_file": 18,
       "combined": 1,
-      "attributed": 1
+      "attributed": 1,
+      "disputed": 0
     },
     {
       "country": "日本",
@@ -1505,21 +1739,23 @@
       "with_image": 1,
       "with_file": 1,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "英国",
-      "records": 2,
+      "records": 3,
       "vol9": 2,
-      "additional": 0,
+      "additional": 1,
       "to_compare": 0,
       "historical": 0,
       "image_metadata": 0,
-      "accession_known": 0,
-      "with_image": 0,
+      "accession_known": 1,
+      "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "加拿大",
@@ -1533,7 +1769,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "瑞典",
@@ -1547,7 +1784,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "德国",
@@ -1561,7 +1799,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "瑞士",
@@ -1575,7 +1814,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "澳大利亚",
@@ -1589,7 +1829,8 @@
       "with_image": 1,
       "with_file": 1,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "波兰",
@@ -1603,7 +1844,8 @@
       "with_image": 1,
       "with_file": 1,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "法国",
@@ -1617,39 +1859,42 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     }
   ],
   "cities": [
     {
       "country": "中国",
       "city": "北京",
-      "records": 96,
+      "records": 98,
       "vol9": 47,
-      "additional": 23,
+      "additional": 24,
       "to_compare": 23,
-      "historical": 3,
+      "historical": 4,
       "image_metadata": 0,
-      "accession_known": 40,
-      "with_image": 51,
+      "accession_known": 41,
+      "with_image": 53,
       "with_file": 32,
       "combined": 1,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
       "city": "上海",
-      "records": 62,
+      "records": 63,
       "vol9": 50,
       "additional": 9,
       "to_compare": 2,
-      "historical": 1,
+      "historical": 2,
       "image_metadata": 0,
       "accession_known": 0,
       "with_image": 21,
       "with_file": 6,
       "combined": 4,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -1664,22 +1909,24 @@
       "with_image": 1,
       "with_file": 1,
       "combined": 1,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
       "city": "南昌",
-      "records": 23,
+      "records": 24,
       "vol9": 14,
       "additional": 8,
-      "to_compare": 1,
+      "to_compare": 2,
       "historical": 0,
       "image_metadata": 0,
       "accession_known": 0,
       "with_image": 14,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1694,7 +1941,8 @@
       "with_image": 4,
       "with_file": 0,
       "combined": 1,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1709,7 +1957,8 @@
       "with_image": 3,
       "with_file": 2,
       "combined": 0,
-      "attributed": 1
+      "attributed": 1,
+      "disputed": 5
     },
     {
       "country": "中国",
@@ -1724,7 +1973,8 @@
       "with_image": 4,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1739,7 +1989,8 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1754,7 +2005,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -1769,7 +2021,8 @@
       "with_image": 8,
       "with_file": 8,
       "combined": 0,
-      "attributed": 1
+      "attributed": 1,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1784,7 +2037,24 @@
       "with_image": 4,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
+    },
+    {
+      "country": "中国",
+      "city": "沈阳",
+      "records": 7,
+      "vol9": 4,
+      "additional": 3,
+      "to_compare": 0,
+      "historical": 0,
+      "image_metadata": 0,
+      "accession_known": 1,
+      "with_image": 3,
+      "with_file": 0,
+      "combined": 1,
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1799,7 +2069,8 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1814,22 +2085,8 @@
       "with_image": 2,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
-    },
-    {
-      "country": "中国",
-      "city": "沈阳",
-      "records": 5,
-      "vol9": 4,
-      "additional": 1,
-      "to_compare": 0,
-      "historical": 0,
-      "image_metadata": 0,
-      "accession_known": 1,
-      "with_image": 1,
-      "with_file": 0,
-      "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1844,7 +2101,8 @@
       "with_image": 2,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1859,7 +2117,8 @@
       "with_image": 2,
       "with_file": 1,
       "combined": 1,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1874,7 +2133,8 @@
       "with_image": 2,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1889,7 +2149,8 @@
       "with_image": 2,
       "with_file": 0,
       "combined": 1,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -1904,7 +2165,8 @@
       "with_image": 3,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1919,7 +2181,8 @@
       "with_image": 3,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -1934,7 +2197,8 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -1949,7 +2213,8 @@
       "with_image": 1,
       "with_file": 1,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "日本",
@@ -1964,7 +2229,24 @@
       "with_image": 1,
       "with_file": 1,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
+    },
+    {
+      "country": "美国",
+      "city": "波士顿",
+      "records": 3,
+      "vol9": 2,
+      "additional": 1,
+      "to_compare": 0,
+      "historical": 0,
+      "image_metadata": 0,
+      "accession_known": 0,
+      "with_image": 0,
+      "with_file": 0,
+      "combined": 0,
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -1979,7 +2261,8 @@
       "with_image": 2,
       "with_file": 2,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "日本",
@@ -1994,7 +2277,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "英国",
@@ -2009,7 +2293,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -2024,22 +2309,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
-    },
-    {
-      "country": "美国",
-      "city": "波士顿",
-      "records": 2,
-      "vol9": 2,
-      "additional": 0,
-      "to_compare": 0,
-      "historical": 0,
-      "image_metadata": 0,
-      "accession_known": 0,
-      "with_image": 0,
-      "with_file": 0,
-      "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -2054,7 +2325,8 @@
       "with_image": 2,
       "with_file": 2,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "瑞典",
@@ -2069,7 +2341,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -2084,7 +2357,8 @@
       "with_image": 2,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -2099,7 +2373,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -2114,7 +2389,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -2129,7 +2405,24 @@
       "with_image": 1,
       "with_file": 1,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
+    },
+    {
+      "country": "中国",
+      "city": "青岛",
+      "records": 2,
+      "vol9": 1,
+      "additional": 0,
+      "to_compare": 1,
+      "historical": 0,
+      "image_metadata": 0,
+      "accession_known": 0,
+      "with_image": 0,
+      "with_file": 0,
+      "combined": 0,
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -2144,7 +2437,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -2159,7 +2453,8 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "德国",
@@ -2174,7 +2469,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "瑞士",
@@ -2189,7 +2485,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -2204,7 +2501,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "加拿大",
@@ -2219,7 +2517,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "日本",
@@ -2234,7 +2533,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -2249,7 +2549,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -2264,7 +2565,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -2279,7 +2581,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -2294,7 +2597,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "加拿大",
@@ -2309,7 +2613,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -2324,22 +2629,8 @@
       "with_image": 1,
       "with_file": 1,
       "combined": 0,
-      "attributed": 0
-    },
-    {
-      "country": "中国",
-      "city": "青岛",
-      "records": 1,
-      "vol9": 1,
-      "additional": 0,
-      "to_compare": 0,
-      "historical": 0,
-      "image_metadata": 0,
-      "accession_known": 0,
-      "with_image": 0,
-      "with_file": 0,
-      "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -2354,7 +2645,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -2369,7 +2661,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "澳大利亚",
@@ -2384,7 +2677,8 @@
       "with_image": 1,
       "with_file": 1,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -2399,7 +2693,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -2414,7 +2709,8 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -2429,7 +2725,8 @@
       "with_image": 1,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -2444,7 +2741,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "中国",
@@ -2459,7 +2757,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "波兰",
@@ -2474,7 +2773,8 @@
       "with_image": 1,
       "with_file": 1,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -2489,7 +2789,8 @@
       "with_image": 1,
       "with_file": 1,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -2504,7 +2805,8 @@
       "with_image": 1,
       "with_file": 1,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "美国",
@@ -2519,7 +2821,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "日本",
@@ -2534,7 +2837,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "日本",
@@ -2549,7 +2853,8 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
     },
     {
       "country": "法国",
@@ -2564,7 +2869,104 @@
       "with_image": 0,
       "with_file": 0,
       "combined": 0,
-      "attributed": 0
+      "attributed": 0,
+      "disputed": 0
+    },
+    {
+      "country": "中国",
+      "city": "九江",
+      "records": 1,
+      "vol9": 0,
+      "additional": 1,
+      "to_compare": 0,
+      "historical": 0,
+      "image_metadata": 0,
+      "accession_known": 0,
+      "with_image": 1,
+      "with_file": 0,
+      "combined": 0,
+      "attributed": 0,
+      "disputed": 0
+    },
+    {
+      "country": "中国",
+      "city": "佛山",
+      "records": 1,
+      "vol9": 0,
+      "additional": 1,
+      "to_compare": 0,
+      "historical": 0,
+      "image_metadata": 0,
+      "accession_known": 0,
+      "with_image": 0,
+      "with_file": 0,
+      "combined": 0,
+      "attributed": 0,
+      "disputed": 0
+    },
+    {
+      "country": "中国",
+      "city": "常州",
+      "records": 1,
+      "vol9": 0,
+      "additional": 0,
+      "to_compare": 0,
+      "historical": 1,
+      "image_metadata": 0,
+      "accession_known": 0,
+      "with_image": 0,
+      "with_file": 0,
+      "combined": 0,
+      "attributed": 0,
+      "disputed": 0
+    },
+    {
+      "country": "美国",
+      "city": "伊萨卡",
+      "records": 1,
+      "vol9": 0,
+      "additional": 1,
+      "to_compare": 0,
+      "historical": 0,
+      "image_metadata": 0,
+      "accession_known": 1,
+      "with_image": 0,
+      "with_file": 0,
+      "combined": 0,
+      "attributed": 0,
+      "disputed": 0
+    },
+    {
+      "country": "英国",
+      "city": "牛津",
+      "records": 1,
+      "vol9": 0,
+      "additional": 1,
+      "to_compare": 0,
+      "historical": 0,
+      "image_metadata": 0,
+      "accession_known": 1,
+      "with_image": 1,
+      "with_file": 0,
+      "combined": 0,
+      "attributed": 0,
+      "disputed": 0
+    },
+    {
+      "country": "美国",
+      "city": "麦迪逊",
+      "records": 1,
+      "vol9": 0,
+      "additional": 1,
+      "to_compare": 0,
+      "historical": 0,
+      "image_metadata": 0,
+      "accession_known": 1,
+      "with_image": 0,
+      "with_file": 0,
+      "combined": 0,
+      "attributed": 0,
+      "disputed": 0
     }
   ],
   "currency": [
@@ -6568,31 +6970,31 @@
   "by_source": [
     {
       "source_type": "图录索引",
-      "records": 142,
+      "records": 145,
       "accession_known": 0,
       "with_image": 0,
       "with_file": 0
     },
     {
       "source_type": "机构资料",
-      "records": 118,
-      "accession_known": 52,
-      "with_image": 86,
+      "records": 121,
+      "accession_known": 54,
+      "with_image": 87,
       "with_file": 41
     },
     {
-      "source_type": "二手著录",
-      "records": 55,
-      "accession_known": 2,
-      "with_image": 35,
-      "with_file": 1
+      "source_type": "馆方条目",
+      "records": 57,
+      "accession_known": 57,
+      "with_image": 22,
+      "with_file": 15
     },
     {
-      "source_type": "馆方条目",
-      "records": 55,
-      "accession_known": 55,
-      "with_image": 21,
-      "with_file": 15
+      "source_type": "二手著录",
+      "records": 56,
+      "accession_known": 2,
+      "with_image": 36,
+      "with_file": 1
     },
     {
       "source_type": "图像元数据",
@@ -6613,6 +7015,20 @@
       "records": 5,
       "accession_known": 0,
       "with_image": 0,
+      "with_file": 0
+    },
+    {
+      "source_type": "研究文章",
+      "records": 3,
+      "accession_known": 0,
+      "with_image": 2,
+      "with_file": 0
+    },
+    {
+      "source_type": "展览报道",
+      "records": 2,
+      "accession_known": 0,
+      "with_image": 1,
       "with_file": 0
     },
     {

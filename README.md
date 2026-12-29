@@ -1,6 +1,8 @@
 # 脊令 · 八大山人作品与流转档案
 
-**第二版 · 2026 年 12 月 29 日**　|　[查看图版与选题](docs/stories.md)　·　[整库下载](https://github.com/m-of-ead/jiling_BDSR/archive/refs/heads/main.zip)　·　[查证与限制](docs/evidence.md)　·　[30 组书法核查线索](data/calligraphy_leads.csv)
+**第三版 · 2026 年 12 月 29 日**　|　[查看图版与选题](docs/stories.md)　·　[整库下载](https://github.com/m-of-ead/jiling_BDSR/archive/refs/heads/main.zip)　·　[查证与限制](docs/evidence.md)　·　[30 组书法核查线索](data/calligraphy_leads.csv)
+
+[台北故宫十件的作者归属](docs/taipei.md) · [逐件复核表](data/taipei_review.csv) · [第三版查漏](docs/research_v3.md) · [26 条另列线索](data/review_queue_v3.csv)
 
 [两册《写生册》逐页对照](docs/albums.md)　·　[第二版考证](docs/research_v2.md)　·　[89 条变动记录](docs/changes_v2.csv)　·　[旧编号查询](data/redirects.csv)
 
@@ -8,27 +10,29 @@
 
 | 要查什么 | 目前可查 | 数据表 |
 | --- | ---: | --- |
-| 作品题名、年代、尺寸、所在地与馆号 | 391 条，含 48 条尚需比对或核实的线索 | [馆藏与著录明细](data/works.csv) |
-| 收藏地分布 | 11 个国家或地区、63 座城市、87 个藏所，包含待核地点 | [国家或地区](stats/by_country.csv) · [城市](stats/by_city.csv) · [机构](stats/by_institution.csv) |
+| 作品题名、年代、尺寸、所在地与馆号 | 405 条，含 53 条尚需比对或核实的线索 | [馆藏与著录明细](data/works.csv) |
+| 收藏地分布 | 11 个国家或地区、69 座城市、95 个藏所，包含待核地点 | [国家或地区](stats/by_country.csv) · [城市](stats/by_city.csv) · [机构](stats/by_institution.csv) |
 | 拍卖行、日期、拍号、估价、成交价 | 1981 至 2026 年间 473 条记录，涉及 50 个拍卖行名称 | [逐笔拍卖明细](data/auctions.csv) |
 | 金额排行、中位数与合计 | 307 条有原币成交金额，按币种、佣金口径和归属分组 | [组内排行](stats/prices_ranked.csv) · [金额汇总](stats/price_by_basis.csv) · [分年金额](stats/price_by_year.csv) |
 | 拍卖结果与缺口 | 315 条有成交报道、5 条流拍、75 条结果未公开、78 条待核 | [按年份](stats/auction_by_year.csv) · [按拍卖行](stats/auction_by_house.csv) · [按城市](stats/auction_by_city.csv) · [按币种](stats/auction_by_currency.csv) |
-| 作品重拍、拆售、入藏 | 14 组、20 条关系，含存疑关联 | [关系与证据](data/relationships.csv)  |
-| 作品有哪些页、屏或分件 | 15 组藏品的 108 条分件，71 条已关联预览 | [逐件索引](data/components.csv) |
-| 曾上拍、现藏不明的作品个案 | 佳士得 6 件，另录一册的 17 开 | [市场作品档案](data/market_works.csv) · [十七开题材与印记](data/market_components.csv) |
-| 图片、局部、高清图源与文件路径 | 541 条图像或来源记录，已保存 299 个预览文件 | [图像总表](data/images.csv) · [图版目录](images/README.md) |
+| 作品重拍、拆售、入藏 | 15 组、21 条关系，含存疑关联 | [关系与证据](data/relationships.csv)  |
+| 作品有哪些页、屏或分件 | 16 组藏品的 112 条分件，71 条已关联预览 | [逐件索引](data/components.csv) |
+| 曾上拍、现藏不明的作品个案 | 10 条个案，另录两册共 26 开 | [市场作品档案](data/market_works.csv) · [两册题材、署款与印记](data/market_components.csv) |
+| 图片、局部、高清图源与文件路径 | 547 条图像或来源记录，已保存 299 个预览文件 | [图像总表](data/images.csv) · [图版目录](images/README.md) |
 
-**391 是著录与线索的条数。** 其中 235 条来自《清画全集》第九卷，108 条为额外著录，33 条可能与其他记录重复，8 条只有历史藏所或权属待核，7 条尚待馆方核实。114 条带有馆藏号或其他登记标识。拍卖会举办地不代表成交后的收藏地。不同表的数字不能相加推算存世量。
+**405 是著录与线索的条数。** 其中 235 条来自《清画全集》第九卷，117 条为额外著录，35 条可能与其他记录重复，11 条只有历史藏所或权属待核，7 条尚待馆方核实。118 条带有馆藏号或其他登记标识。拍卖会举办地不代表成交后的收藏地。不同表的数字不能相加推算存世量。
 
-## 同一个画家，两册写生，相隔 42 年
+## 两册《写生》，哪一本可以用来讲朱耷？
 
-| 1659 年 · 传綮《写生册》第二开 | 1701 年 · 朱耷《写生册》第六开 |
+**台北故宫的十条著录需要逐件判断。** “本人”仅指来源直接归名。辛巳册、《小行楷黄庭经》和三件有异本线索的作品均标为“存疑”。馆方原题、较早的肯定意见和后来的异议保留在[复核表](data/taipei_review.csv)。
+
+| 1659 年 · 传綮《写生册》第二开 | 辛巳款 · 传朱耷《写生册》第六开 |
 | --- | --- |
-| <a href="docs/albums.md"><img src="images/shuge/C056-02.jpg" width="310" alt="传綮写生册第二开，芋"></a> | <a href="docs/albums.md"><img src="images/shuge/C055-06.jpg" width="310" alt="朱耷写生册第六开，芋"></a> |
+| <a href="docs/albums.md"><img src="images/shuge/C056-02.jpg" width="310" alt="传綮写生册第二开，芋"></a> | <a href="docs/albums.md"><img src="images/shuge/C055-06.jpg" width="310" alt="传朱耷写生册第六开，芋"></a> |
 
-画的是同一种东西。早年的芋旁边题了四行诗，晚年的芋被挪到了右下角。两册另有水仙、芙蓉可以逐页比较。[查看两册共 27 开和 2 张封面](docs/albums.md)
+左边是有清宫著录与印鉴比对支持的传綮本。右边是王世杰旧藏本，王方宇曾质疑其为张大千仿作，判断见李敖书信转引。不能用这两页推断朱耷四十二年间的画风变化。[为什么分开处理](docs/taipei.md) · [查看两册共 27 开和 2 张封面](docs/albums.md)
 
-图像由国立故宫博物院（台北）提供，书格未曾整理，[早册](https://www.shuge.org/view/shi_chuanqi_xie_sheng_ce/) · [晚册](https://www.shuge.org/view/ba_da_shan_ren_xie_sheng_ce/)，本库保存缩放预览，按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 署名。
+图像由国立故宫博物院（台北）提供，书格未曾整理，[己亥款本](https://www.shuge.org/view/shi_chuanqi_xie_sheng_ce/) · [辛巳款本](https://www.shuge.org/view/ba_da_shan_ren_xie_sheng_ce/)，本库保存缩放预览，按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 署名。
 
 ## 从馆藏到拍场
 
