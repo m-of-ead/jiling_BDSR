@@ -1,6 +1,6 @@
 # 朱耷生平的 45 组出处与考证
 
-[回到传记](README.md)　·　[按年找作品](timeline.md)　·　[图版与版本说明](#images)
+[回到传记](README.md)　·　[按年找作品](timeline.md)　·　[原字、读音与释义](#glyphs)　·　[图版与版本说明](#images)
 
 **先看谁在说话。** 朱耷能直接告诉我们自己写过什么，有时也写作画的地点和时间。饶宇朴与他同门，裘琏与他有交往，两人都曾追记往事。邵长蘅亲自赴约，传里也有听来的旧事和作者设想。陈鼎见过诗画、问过乡人，他没有自称亲见临川焚衣。读每段时，先看作者在场与否，再问记载离事发多少年。
 
@@ -82,9 +82,7 @@
 
 [上博《山居清眺图》轴](https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00166627) · [《画史会要》卷四](https://www.shidianguji.com/zh/book/NGJ89241199902626748621/chapter/1lvmz81xmgsvc) · [四库本对读](https://zh.wikisource.org/wiki/畫史㑹要_%28四庫全書本%29/卷4) · [自序](https://www.shidianguji.com/zh/book/NGJ89241199902626748621/chapter/1lvmz7d7fs4de) · [重校题署](https://www.shidianguji.com/zh/book/NGJ89241199901723270060/chapter/1lvdxkcviuasr) · [周颖辨撰者](https://www.reform.net.cn/web/article/1426722225150775298/web/content_1426722225150775298.html) · [北京画院学术讨论](https://m.thepaper.cn/newsDetail_forward_28801802?commTag=true)
 
-**父亲的姓名**　上海博物馆《山居清眺图》展签写作 `朱谋𪇼`，字太冲，一作太翀，号鹿洞。末字 <a href="images/u2a1fc.png"><img src="images/u2a1fc.png" width="28" align="middle" alt="左为堇、八、土上下叠，右为鳥"></a>（`U+2A1FC`）是“難”的异体字。部分字体缺这个字，传记正文借“難”代显，并附原字图。检索馆藏或转引展签时，请用原字。
-
-字形据教育部[《异体字字典》A04467-006](https://dict.variants.moe.edu.tw/dictView.jsp?ID=49210)所列[手写字图](https://dict.variants.moe.edu.tw/rbt/sword/sworda/sa04467/006.jpg)。这张图用来辨认字形，并非画家本人的手迹。
+**父亲的姓名**　上海博物馆《山居清眺图》展签写作 `朱谋𪇼`，字太冲，一作太翀，号鹿洞。正文写作朱谋難（末字原作 <a href="#glyphs"><img src="images/u2a1fc.png" width="21" align="middle" alt="難的异体，右边为鳥"></a>，暂读 nán，是“難”的异体字）。
 
 **卒年考辨**　按“贞吉”“太冲”“鹿洞”核人。朱谋垔所编画史载劳病中年而殁，陈鼎传则与甲申国变相连。前者家族关系、作画情形更具体，但崇祯四年自序和各条写成的日期未必相同。倾向早丧父，参看北京大学学者朱良志的讨论。展签只列生卒不详。
 
@@ -286,7 +284,13 @@
 
 [裘琏《寄个山綮公二首》](https://www.shidianguji.com/book/HY0889/chapter/1kobb8te93lei) · [台北故宫《明朱耷题画诗》](https://digitalarchive.npm.gov.tw/Collection/Detail/34933?dep=P) · [凌利中考证与图 25](https://m.thepaper.cn/newsDetail_forward_34709426) · [“看”“竹”](https://imgpai.thepaper.cn/newpai/image/media/1797397047419_Yhb3s8_1797397074181.jpg?x-oss-process=image%2Fresize%2Cw_1024) · [“图”与行书](https://imgpai.thepaper.cn/newpai/image/media/1797397047337_D8ywbR_1797397074781.jpg?x-oss-process=image%2Fresize%2Cw_1024) · [胡亦堂题字](https://imgpai.thepaper.cn/newpai/image/media/1797397047254_SENPsD_1797397075066.jpg?x-oss-process=image%2Fresize%2Cw_1024)
 
-《横山初集》卷十三查“吴绫如有寄，乞为画秋屏”。来诗有求画之意，屏风是否画成未详。購書001014，题名沿馆方旧称“明”，按落款“亇山傳綮”“辛亥臘盡”与馆方编年读作 1671。这里依馆方著录使用，缺少可独立核定笔迹的材料，亦不据此断题诗全出自其创作。夏雯《㧬画看竹图》乙卯作画，朱题丙辰秋，胡题未署年。上博研究者凌利中讨论早期交游，不能据此演成同席合写。
+《横山初集》卷十三查“吴绫如有寄，乞为画秋屏”。来诗有求画之意，屏风是否画成未详。
+
+**《题画诗》的署名**　台北故宫藏品購書001014，题名沿馆方旧称“明”。馆方将落款录作 `亇山傳綮`，正文和年表按今字写作“个山传綮”（首字原作 <a href="#glyphs"><img src="images/u4e87.png" width="21" align="middle" alt="个的异体，三画，末笔带钩"></a>，读 gè，即“个”）。据“辛亥臘盡”及馆方编年，系于 1671 年。作品归属依馆方著录，笔迹尚未独立核定，题诗也未必都由朱耷创作。
+
+**《看竹图》的题名**　上海博物馆研究者凌利中在图 25 中将夏雯画册题名录为 `《㧬画看竹图》`。题名中的画法暂写作“拱画”（首字原作 <a href="#glyphs"><img src="images/u39ec.png" width="21" align="middle" alt="上为巩，下为手"></a>，读 gǒng，意为把纸面拱起，“拱”仅借音）。朱耷在引首写了“看竹圖”三字，正文据此简称《看竹图》。夏雯于乙卯年作画，朱耷于丙辰年秋题字，胡亦堂的题字未署年。这件画册可以用来考察几人的交游，尚不足以断定他们同席题写。
+
+[两处原字和字典出处](#glyphs)
 
 回到[第 6 节](README.md#c06)
 
@@ -469,6 +473,22 @@
 《搔背图》轴藏北京画院，轴上“略用八大小册本”。“曾临八大山人人物画册中有搔背翁”见上博所引 1928 年相关画稿，年份属于稿，勿误加给轴。北京画院另举齐白石临八大画鱼的例子。饶跋“每事取法古人，而事不为古人所缚”是友人品评，末尾的两代临习是本文选取的对应关系。
 
 回到[第 13 节](README.md#c13)
+
+<a id="glyphs"></a>
+
+## 原字、读音与释义
+
+正文和年表用常见字方便阅读。检索或引用时，请复制下表中的原字或完整写法。即使字体把原字显示成方框，复制后仍保留原字符。点击字图可查看原图。图样均取自字书，仅供辨字。拼音按普通话标注。
+
+| 用处 | 代用字、字图与读音 | 原字与原文（可复制） |
+| --- | --- | --- |
+| [父亲姓名](#s07) | 難 <a href="images/u2a1fc.png"><img src="images/u2a1fc.png" width="28" align="middle" alt="難的异体，右边为鳥"></a><br>暂读 nán<br>“難”的异体 | `𪇼` · `U+2A1FC`<br>`朱谋𪇼` |
+| [《题画诗》落款](#s27) | 个 <a href="images/u4e87.png"><img src="images/u4e87.png" width="28" align="middle" alt="个的异体，三画，末笔带钩"></a><br>gè，即“个” | `亇` · `U+4E87`<br>`亇山傳綮` |
+| [夏雯画册题名](#s27) | 拱 <a href="images/u39ec.png"><img src="images/u39ec.png" width="28" align="middle" alt="上为巩，下为手"></a><br>gǒng，把纸面拱起<br>“拱”仅借音 | `㧬` · `U+39EC`<br>`㧬画看竹图` |
+
+- **難**　教育部[《异体字字典》A04467-006](https://dict.variants.moe.edu.tw/dictView.jsp?ID=49210)收此字为“難”的异体，列 nán、nàn 两读。[上博展签](https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00166627)可核姓名，未标读音。[中文维基百科“八大山人”条的家世一节](https://zh.wikipedia.org/wiki/八大山人)标 nán，仅作今人读法的参考。本文暂取 nán，尚未找到家族文献为此名注音。字图取自《异体字字典》的[手写字样](https://dict.variants.moe.edu.tw/rbt/sword/sworda/sa04467/006.jpg)。
+- **个**　同书 [A00190-002](https://dict.variants.moe.edu.tw/dictView.jsp?ID=1541) 和 [A00190-001](https://dict.variants.moe.edu.tw/dictView.jsp?ID=1540) 将落款首字和“个”都列在“個”下。“个山”是朱耷的别号，首字按字典本音读 gè。字图取自前一条的[手写字样](https://dict.variants.moe.edu.tw/rbt/sword/sworda/sa00190/002.jpg)。
+- **拱**　同书 [C04204](https://dict.variants.moe.edu.tw/dictView.jsp?ID=86192&la=0) 标今音 gǒng。[《重订直音篇》卷二手部第 109 页](https://dict.variants.moe.edu.tw/book_piece/062/468659.png)也注“音拱”。这里只借“拱”提示读音，引用画册题名时保留原字。字图截自[《字汇》卷五手部第 44 页右栏](https://dict.variants.moe.edu.tw/book_piece/036/1320673.png)。使纸面凸起的画法见[《汉典》第三义](https://zdic.net/hans/%E3%A7%AC)。
 
 <a id="images"></a>
 
