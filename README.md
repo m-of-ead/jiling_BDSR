@@ -1,22 +1,36 @@
 # 脊令 · 八大山人作品与流转档案
 
-**第一版 · 2026 年 12 月 29 日**　|　[查看图版与选题](docs/stories.md)　·　[整库下载](https://github.com/m-of-ead/jiling_BDSR/archive/refs/heads/main.zip)　·　[查证与限制](docs/evidence.md)　·　[30 组书法核查线索](data/calligraphy_leads.csv)
+**第二版 · 2026 年 12 月 29 日**　|　[查看图版与选题](docs/stories.md)　·　[整库下载](https://github.com/m-of-ead/jiling_BDSR/archive/refs/heads/main.zip)　·　[查证与限制](docs/evidence.md)　·　[30 组书法核查线索](data/calligraphy_leads.csv)
+
+[两册《写生册》逐页对照](docs/albums.md)　·　[第二版考证](docs/research_v2.md)　·　[89 条变动记录](docs/changes_v2.csv)　·　[旧编号查询](data/redirects.csv)
 
 朱耷的作品今天在哪里？一册画分成了几件拍品？哪些又回到博物馆？这里把馆藏、著录、拍卖和图版分开登记，再用有出处的关系连接它们。
 
 | 要查什么 | 目前可查 | 数据表 |
 | --- | ---: | --- |
-| 作品题名、年代、尺寸、所在地与馆号 | 378 条，含 43 条尚需比对或核实的线索 | [馆藏与著录明细](data/works.csv) |
-| 收藏地分布 | 10 个国家或地区、60 座城市、82 个藏所，包含待核地点 | [国家或地区](stats/by_country.csv) · [城市](stats/by_city.csv) · [机构](stats/by_institution.csv) |
+| 作品题名、年代、尺寸、所在地与馆号 | 391 条，含 48 条尚需比对或核实的线索 | [馆藏与著录明细](data/works.csv) |
+| 收藏地分布 | 11 个国家或地区、63 座城市、87 个藏所，包含待核地点 | [国家或地区](stats/by_country.csv) · [城市](stats/by_city.csv) · [机构](stats/by_institution.csv) |
 | 拍卖行、日期、拍号、估价、成交价 | 1981 至 2026 年间 473 条记录，涉及 50 个拍卖行名称 | [逐笔拍卖明细](data/auctions.csv) |
 | 金额排行、中位数与合计 | 307 条有原币成交金额，按币种、佣金口径和归属分组 | [组内排行](stats/prices_ranked.csv) · [金额汇总](stats/price_by_basis.csv) · [分年金额](stats/price_by_year.csv) |
 | 拍卖结果与缺口 | 315 条有成交报道、5 条流拍、75 条结果未公开、78 条待核 | [按年份](stats/auction_by_year.csv) · [按拍卖行](stats/auction_by_house.csv) · [按城市](stats/auction_by_city.csv) · [按币种](stats/auction_by_currency.csv) |
-| 作品重拍、拆售、入藏 | 14 组、20 条关系，含存疑关联 | [关系与证据](data/relationships.csv) · [册页分件](data/components.csv) |
-| 图片、局部、高清图源与文件路径 | 479 条图像或来源记录，已保存 268 个预览文件 | [图像总表](data/images.csv) · [图版目录](images/README.md) |
+| 作品重拍、拆售、入藏 | 14 组、20 条关系，含存疑关联 | [关系与证据](data/relationships.csv)  |
+| 作品有哪些页、屏或分件 | 15 组藏品的 108 条分件，71 条已关联预览 | [逐件索引](data/components.csv) |
+| 曾上拍、现藏不明的作品个案 | 佳士得 6 件，另录一册的 17 开 | [市场作品档案](data/market_works.csv) · [十七开题材与印记](data/market_components.csv) |
+| 图片、局部、高清图源与文件路径 | 541 条图像或来源记录，已保存 299 个预览文件 | [图像总表](data/images.csv) · [图版目录](images/README.md) |
 
-**378 是著录与线索的条数。** 其中 235 条来自《清画全集》第九卷，100 条为额外著录，30 条可能与其他记录重复，7 条只有历史藏所或权属待核，6 条尚待馆方核实。109 条带有馆藏号或其他登记标识。拍卖会举办地不代表成交后的收藏地。不同表的数字不能相加推算存世量。
+**391 是著录与线索的条数。** 其中 235 条来自《清画全集》第九卷，108 条为额外著录，33 条可能与其他记录重复，8 条只有历史藏所或权属待核，7 条尚待馆方核实。114 条带有馆藏号或其他登记标识。拍卖会举办地不代表成交后的收藏地。不同表的数字不能相加推算存世量。
 
-## 先看三个发现
+## 同一个画家，两册写生，相隔 42 年
+
+| 1659 年 · 传綮《写生册》第二开 | 1701 年 · 朱耷《写生册》第六开 |
+| --- | --- |
+| <a href="docs/albums.md"><img src="images/shuge/C056-02.jpg" width="310" alt="传綮写生册第二开，芋"></a> | <a href="docs/albums.md"><img src="images/shuge/C055-06.jpg" width="310" alt="朱耷写生册第六开，芋"></a> |
+
+画的是同一种东西。早年的芋旁边题了四行诗，晚年的芋被挪到了右下角。两册另有水仙、芙蓉可以逐页比较。[查看两册共 27 开和 2 张封面](docs/albums.md)
+
+图像由国立故宫博物院（台北）提供，书格未曾整理，[早册](https://www.shuge.org/view/shi_chuanqi_xie_sheng_ce/) · [晚册](https://www.shuge.org/view/ba_da_shan_ren_xie_sheng_ce/)，本库保存缩放预览，按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 署名。
+
+## 从馆藏到拍场
 
 ### 上海和北京，在同一套图录中占了多少？
 
@@ -24,7 +38,7 @@
 
 ### 八大山人的《鱼石图》，是哪一张？
 
-同一卷中至少有四个题名完全相同的记录。上海、纽约、北京的三张为立轴，克利夫兰那张是横向展开的手卷。[并排看四条记录与两张实图](docs/stories.md#fish)。如果仅按题名去重，四个馆的藏品就会被合成一件。
+同一卷中至少有四个题名完全相同的记录。上海、纽约、北京的三张为立轴，克利夫兰那张是横向展开的手卷。[并排看四条记录与三张实图](docs/stories.md#fish)。如果仅按题名去重，四个馆的藏品就会被合成一件。
 
 ### 一册画出现两次，有几种可能？
 
@@ -37,4 +51,4 @@
 - [统计边界和异常](docs/evidence.md) · [编目规则](docs/cataloguing.md) · [来源分布](stats/catalogue_sources.csv) · [历年市场研究的 29 条独立统计](data/market_benchmarks.csv)
 - 下载后在仓库根目录运行 `node tools/recount.mjs` 可复核关联、金额、图像文件和表格。以 JSON 为明细来源，修订后运行 `node tools/recount.mjs --write` 重建中文表及统计。修改版本时同步更新脚本的统计日期和本页数字。图录底表、图像来源底表、书法线索及研究说明须另行维护。
 
-**收录范围**　公开可回查的第一批记录。未完成全球私藏、全套出版物和各拍卖行历史档案的逐件普查。作者归属沿用来源并标出争议，未做真伪鉴定。图像按发布页面分别记录权利说明，使用前请逐项核对。
+**收录范围**　公开可回查的阶段性记录。未完成全球私藏、全套出版物和各拍卖行历史档案的逐件普查。作者归属沿用来源并标出争议，未做真伪鉴定。图像按发布页面分别记录权利说明，使用前请逐项核对。

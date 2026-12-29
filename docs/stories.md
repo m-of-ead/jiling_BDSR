@@ -1,6 +1,6 @@
 # 从一册画开始，沿着证据找到下一站
 
-[返回项目首页](../README.md) · [查每次拍卖](../data/auctions.csv) · [查关系证据](../data/relationships.csv) · [查图像来源](../data/images.csv)
+[两册写生逐页对照](albums.md) · [返回项目首页](../README.md) · [查每次拍卖](../data/auctions.csv) · [查关系证据](../data/relationships.csv) · [查图像来源](../data/images.csv)
 
 ## 01　十八开画册，为什么有两张成交单？
 
@@ -46,14 +46,18 @@
 | --- | --- | --- | --- |
 | Q049 | [上海 · 上海博物馆](https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00166659) | 立轴 · 尺寸待补 | 上博推定 1696 年 |
 | Q050 | [纽约 · 大都会艺术博物馆](https://www.metmuseum.org/art/collection/search/41491) | 立轴 135.3 x 61 cm | 1699 · 1989.363.137 |
-| Q141 | [北京 · 故宫博物院](https://minghuaji.dpm.org.cn/paint/detail?id=2e9397d7d1834b049c6fa57d64fce565) | 立轴 58.3×48.6厘米 | 新00076950，馆号待复核 |
+| Q141 | [北京 · 故宫博物院](https://minghuaji.dpm.org.cn/paint/detail?id=2e9397d7d1834b049c6fa57d64fce565) | 立轴 58.3×48.6厘米 | [新00076950](https://digicol.dpm.org.cn/cultural/detail?id=b365dfdd3b674184ba0ef236b4448ede) |
 | Q160 | [克利夫兰 · 克利夫兰艺术博物馆](https://www.clevelandart.org/art/1953.247) | 手卷 29.6 × 158.4 cm | 17世纪中晚期 · 1953.247 |
 
 | 北京 · 故宫博物院 | 纽约 · 大都会艺术博物馆 |
 | --- | --- |
 | <img src="../images/commons/commons-123.jpg" alt="故宫博物院藏鱼石图" width="230"> | <img src="../images/met/met-41491-01.png" alt="纽约大都会艺术博物馆藏鱼石图" width="180"> |
 
-两幅预览未按原物比例缩放。适合先让观众辨认鱼的位置和留白，再展示尺幅。最后拉出克利夫兰长达 158.4 厘米的横卷，让观众看到一幅画如何因展开方向改变观看节奏。
+[克利夫兰 · 克利夫兰艺术博物馆，1953.247](https://www.clevelandart.org/art/1953.247)
+
+![克利夫兰藏鱼石图横卷](../images/cleveland/Q160.png)
+
+三幅预览未按原物比例缩放。适合先让观众辨认鱼的位置和留白，再展示尺幅。最后拉出克利夫兰长达 158.4 厘米的横卷，让观众看到一幅画如何因展开方向改变观看节奏。
 
 ## 03　同一册画，三次走上拍场
 

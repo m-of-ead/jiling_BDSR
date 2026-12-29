@@ -4,9 +4,9 @@ import {createHash} from 'node:crypto'
 import {fileURLToPath} from 'node:url'
 process.chdir(fileURLToPath(new URL('../',import.meta.url)))
 const read=key=>JSON.parse(readFileSync('data/json/'+key+'.json','utf8'))
-const input={works:read('works'),sales:read('auctions'),links:read('relationships'),images:read('images'),parts:read('components')}
+const input={works:read('works'),sales:read('auctions'),links:read('relationships'),images:read('images'),parts:read('components'),redirects:read('redirects'),history:read('market_works'),mparts:read('market_components')}
 const benchmarks=read('market_benchmarks')
-const validate=({works,sales,parts,images,links})=>{
+const validate=({works,sales,parts,images,links,redirects,history,mparts})=>{
  const all=[...works,...sales],ids=new Set(all.map(x=>x.id)),wids=new Set(works.map(x=>x.id))
  const check=(b,m)=>{if(!b)throw new Error(m)}
  const unique=(list,fn,m)=>{let keys=list.map(fn);check(new Set(keys).size===keys.length,m)}
@@ -26,6 +26,15 @@ const validate=({works,sales,parts,images,links})=>{
     if(s.reported_cny!=null) check(s.reported_cny>0&&s.status==='成交','折合金额错误 '+s.id)
     if(s.low!=null&&s.high!=null)check(s.low<=s.high,'估价倒置 '+s.id)
  }
+ unique(parts,x=>x.part_id,'分件编号重复')
+ unique(parts.filter(x=>x.accession),x=>[x.parent_id,x.accession].join('|'),'分件登记号重复')
+ unique(redirects,x=>x.old_id,'旧编号重复')
+ unique(history,x=>x.object_id,'市场研究编号重复')
+ for(let x of redirects)check(!ids.has(x.old_id)&&wids.has(x.active_id)&&url(x.previous_source)&&url(x.main_source),'别名映射无效 '+x.old_id)
+ unique(mparts,x=>[x.object_id,x.leaf].join("|"),"重复市场分件")
+ for(let x of mparts)check(history.some(h=>h.object_id===x.object_id&&h.auction_id===x.auction_id),"未对应原册 "+x.object_id)
+ for(let x of history)check(sales.some(s=>s.id===x.auction_id&&s.price===x.price&&s.currency===x.currency&&s.sale_date===x.sale_date)&&url(x.source_url),'拍卖数据不一致 '+x.auction_id)
+ for(let x of parts)if(x.preview)check(images.some(i=>i.file===x.preview&&i.record_id===x.parent_id),'分件图版错误 '+x.part_id)
  for(let x of parts)check(wids.has(x.parent_id)&&url(x.source_url),'分件主记录不存在 '+x.parent_id)
  for(let x of links)check(ids.has(x.from_id)&&ids.has(x.to_id)&&url(x.evidence_url),'关联错误 '+x.group_id)
  for(let x of images)check((!x.record_id||ids.has(x.record_id))&&url(x.source_url),'图版来源或关联错误 '+x.caption)
@@ -38,7 +47,7 @@ const validate=({works,sales,parts,images,links})=>{
  }
  return {records:all.length,previews:stored.length}
 }
-const summarize=({works,sales,images,parts,links})=>{
+const summarize=({works,sales,images,parts,links,redirects,history,mparts})=>{
 const uniq=xs=>[...new Set(xs)], count=(xs,k,v)=>xs.filter(x=>x[k]===v).length;
 function group(xs,keys){let a={};for(let o of xs){let vals=keys.map(k=>o[k]),t=JSON.stringify(vals);(a[t]??=[]).push(o)}return Object.values(a).map(rows=>[Object.fromEntries(keys.map(k=>[k,rows[0][k]])),rows])}
 function geo(ks){return group(works,ks).map(([k,r])=>({...k,records:r.length,vol9:count(r,'coverage','第九卷'),additional:count(r,'coverage','补充著录'),to_compare:count(r,'coverage','待比对'),historical:count(r,'coverage','历史或权属待核'),image_metadata:count(r,'coverage','待馆核'),accession_known:r.filter(x=>x.accession).length,with_image:r.filter(x=>x.image_url).length,with_file:r.filter(x=>x.preview).length,combined:count(r,'attribution','合创'),attributed:count(r,'attribution','传款')})).sort((a,b)=>b.records-a.records||b.vol9-a.vol9)}
@@ -50,6 +59,12 @@ let by_city_market=market(['city','currency','city_evidence']);
 let by_source=group(works,['source_type']).map(([k,r])=>({...k,records:r.length,accession_known:r.filter(o=>o.accession).length,with_image:r.filter(o=>o.image_url).length,with_file:r.filter(o=>o.preview).length})).sort((a,b)=>b.records-a.records);
 let ranking=[];
 for(let row of prices){let p=sales.filter(x=>x.status==='成交'&&x.price!=null&&x.currency===row.currency&&x.price_type===row.price_type&&x.attribution===row.attribution).sort((a,b)=>b.price-a.price);let rank=1;for(let j=0;j<p.length;j++){let x=p[j];if(j&&x.price!==p[j-1].price)rank=j+1;let {id,title,currency,price_type,attribution,price,hammer,house,sale_date,lot,source_url}=x;ranking.push({currency,price_type,attribution,rank,title,price,hammer,house,sale_date,lot,id,source_url})}}
+stats.with_dimensions=works.filter(x=>x.dimensions).length;
+stats.with_creation_date=works.filter(x=>x.date).length;
+stats.with_format=works.filter(x=>x.format).length;
+stats.component_parents=uniq(parts.map(x=>x.parent_id)).length;
+stats.redirects=redirects.length;
+stats.market_case_studies=history.length;stats.market_component_records=mparts.length;
 stats.known_lot_numbers=sales.filter(x=>x.lot).length;
 stats.exact_sale_dates=sales.filter(x=>x.sale_date.length===10).length;
 stats.city_inferred=sales.filter(x=>x.city_evidence==='推定待核').length;
@@ -58,6 +73,27 @@ return {stats,locations,countries,cities,currency,prices,years,houses,by_year_pr
 }
 const csv=(rows,fields=Object.keys(rows[0]))=>{if(typeof fields==='string')fields=fields.split(' ');let escape=x=>{let v=String(x??'');if(/^[+=@]/.test(v))v="'"+v;return /[",\r\n]/.test(v)?'"'+v.replaceAll('"','""')+'"':v};return '\uFEFF'+fields.join(',')+'\n'+rows.map(r=>fields.map(k=>escape(r[k])).join(',')).join('\n')+'\n'}
 const columns={
+"leaf":"拍品图录序号","seal":"印文线索",
+"part_id":"分件编号",
+"scope_note":"核对说明",
+"old_id":"旧编号",
+"active_id":"保留编号",
+"previous_source":"旧出处",
+"main_source":"主出处",
+"associated_id":"对应主表编号",
+"year_hint":"年款或年代",
+"history":"递藏或出版",
+"extra_url":"参照来源",
+"object_id":"研究编号",
+"former_collection":"历史藏所或藏家",
+"place_status":"目前藏地",
+"auction_id":"关联拍卖编号",
+"material":"材质",
+"volume":"著录位置",
+"transcription":"异名与争议",
+"evidence":"证据类型",
+"action":"处理",
+
   "id": "记录编号",
   "title": "题名",
   "country": "国家或地区",
@@ -147,9 +183,12 @@ write('data/auctions',D.sales,'id title sale_date year house city sale lot curre
 write('data/images',D.images)
 write('data/relationships',D.links)
 write('data/components',D.parts)
+write('data/redirects',D.redirects)
+write('data/market_works',D.history)
+write('data/market_components',D.mparts)
 write('data/market_benchmarks',B,null,{currency:'报道币种'})
 for(let [k,v] of Object.entries({by_institution:'locations',by_country:'countries',by_city:'cities',price_by_basis:'prices',auction_by_currency:'currency',auction_by_year:'years',auction_by_house:'houses',price_by_year:'by_year_price',auction_by_city:'by_city_market',catalogue_sources:'by_source',prices_ranked:'ranking'}))write('stats/'+k,R[v])
-for(let [k,v] of Object.entries({works:D.works,auctions:D.sales,images:D.images,components:D.parts,relationships:D.links,market_benchmarks:B})) files['data/json/'+k+'.json']='[\n'+v.map(x=>JSON.stringify(x)).join(',\n')+'\n]\n'
+for(let [k,v] of Object.entries({works:D.works,auctions:D.sales,images:D.images,components:D.parts,redirects:D.redirects,market_works:D.history,market_components:D.mparts,relationships:D.links,market_benchmarks:B})) files['data/json/'+k+'.json']='[\n'+v.map(x=>JSON.stringify(x)).join(',\n')+'\n]\n'
 let {ranking,...summary}=R;files['stats/summary.json']=JSON.stringify(summary,null,2)+'\n'
 return files}
 const verification=validate(input)
