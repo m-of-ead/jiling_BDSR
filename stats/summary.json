@@ -22,20 +22,20 @@
       "合创": 8,
       "传款": 2
     },
-    "auction_records": 471,
+    "auction_records": 473,
     "auction_houses": 50,
     "year_range": [
       1981,
       2026
     ],
     "sale_status": {
-      "待核": 76,
+      "待核": 78,
       "成交": 315,
       "流拍": 5,
       "未公开": 75
     },
     "auction_attribution": {
-      "本人": 376,
+      "本人": 378,
       "传款": 17,
       "合创": 6,
       "存疑": 4,
@@ -44,19 +44,19 @@
     "priced": 307,
     "reported_cny_only": 8,
     "hammer": 17,
-    "media_records": 477,
+    "media_records": 479,
     "preview_files": 268,
     "matched_files": 245,
     "objects_with_file": 59,
     "lots_with_file": 7,
     "works_with_img": 128,
-    "lots_with_img": 115,
+    "lots_with_img": 117,
     "links": 20,
     "groups": 14,
     "parts": 11,
     "known_lot_numbers": 220,
-    "exact_sale_dates": 439,
-    "city_inferred": 168,
+    "exact_sale_dates": 441,
+    "city_inferred": 170,
     "price_types": {
       "含佣": 81,
       "成交口径未明": 225,
@@ -2424,14 +2424,14 @@
   "currency": [
     {
       "currency": "CNY",
-      "events": 281,
+      "events": 283,
       "sold": 218,
       "priced": 218,
       "reported_cny_only": 0,
       "unsold": 5,
       "withdrawn": 0,
       "undisclosed": 4,
-      "unverified": 54
+      "unverified": 56
     },
     {
       "currency": "HKD",
@@ -3719,14 +3719,14 @@
     {
       "year": 2026,
       "currency": "CNY",
-      "events": 19,
+      "events": 21,
       "sold": 15,
       "priced": 15,
       "reported_cny_only": 0,
       "unsold": 1,
       "withdrawn": 0,
       "undisclosed": 0,
-      "unverified": 3
+      "unverified": 5
     },
     {
       "year": 2026,
@@ -3947,6 +3947,18 @@
       "unverified": 2
     },
     {
+      "house": "上海嘉禾",
+      "currency": "CNY",
+      "events": 6,
+      "sold": 3,
+      "priced": 3,
+      "reported_cny_only": 0,
+      "unsold": 1,
+      "withdrawn": 0,
+      "undisclosed": 0,
+      "unverified": 2
+    },
+    {
       "house": "中鸿信",
       "currency": "CNY",
       "events": 5,
@@ -3969,18 +3981,6 @@
       "withdrawn": 0,
       "undisclosed": 0,
       "unverified": 2
-    },
-    {
-      "house": "上海嘉禾",
-      "currency": "CNY",
-      "events": 4,
-      "sold": 3,
-      "priced": 3,
-      "reported_cny_only": 0,
-      "unsold": 1,
-      "withdrawn": 0,
-      "undisclosed": 0,
-      "unverified": 0
     },
     {
       "house": "华艺国际",
@@ -6266,14 +6266,14 @@
       "city": "上海",
       "currency": "CNY",
       "city_evidence": "推定待核",
-      "events": 18,
+      "events": 20,
       "sold": 12,
       "priced": 12,
       "reported_cny_only": 0,
       "unsold": 0,
       "withdrawn": 0,
       "undisclosed": 0,
-      "unverified": 6
+      "unverified": 8
     },
     {
       "city": "上海",
