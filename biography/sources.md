@@ -82,7 +82,11 @@
 
 [上博《山居清眺图》轴](https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00166627) · [《画史会要》卷四](https://www.shidianguji.com/zh/book/NGJ89241199902626748621/chapter/1lvmz81xmgsvc) · [四库本对读](https://zh.wikisource.org/wiki/畫史㑹要_%28四庫全書本%29/卷4) · [自序](https://www.shidianguji.com/zh/book/NGJ89241199902626748621/chapter/1lvmz7d7fs4de) · [重校题署](https://www.shidianguji.com/zh/book/NGJ89241199901723270060/chapter/1lvdxkcviuasr) · [周颖辨撰者](https://www.reform.net.cn/web/article/1426722225150775298/web/content_1426722225150775298.html) · [北京画院学术讨论](https://m.thepaper.cn/newsDetail_forward_28801802?commTag=true)
 
-按“贞吉”“太冲”“鹿洞”核人，父名字形随上博，异体或缺字不据自动识别改写。朱谋垔所编画史载劳病中年而殁，陈鼎传则与甲申国变相连。前者家族关系、作画情形更具体，但崇祯四年自序和各条写成的日期未必相同。倾向早丧父，参看北京大学学者朱良志的讨论。展签只列生卒不详。
+**父亲的姓名**　上海博物馆《山居清眺图》展签写作 `朱谋𪇼`，字太冲，一作太翀，号鹿洞。末字 <a href="images/u2a1fc.png"><img src="images/u2a1fc.png" width="28" align="middle" alt="左为堇、八、土上下叠，右为鳥"></a>（`U+2A1FC`）是“難”的异体字。部分字体缺这个字，传记正文借“難”代显，并附原字图。检索馆藏或转引展签时，请用原字。
+
+字形据教育部[《异体字字典》A04467-006](https://dict.variants.moe.edu.tw/dictView.jsp?ID=49210)所列[手写字图](https://dict.variants.moe.edu.tw/rbt/sword/sworda/sa04467/006.jpg)。这张图用来辨认字形，并非画家本人的手迹。
+
+**卒年考辨**　按“贞吉”“太冲”“鹿洞”核人。朱谋垔所编画史载劳病中年而殁，陈鼎传则与甲申国变相连。前者家族关系、作画情形更具体，但崇祯四年自序和各条写成的日期未必相同。倾向早丧父，参看北京大学学者朱良志的讨论。展签只列生卒不详。
 
 回到[第 1 节](README.md#c01)、[第 3 节](README.md#c03)、[第 12 节](README.md#c12)
 
@@ -474,6 +478,6 @@
 - 《古梅图》轴，故宫博物院藏，库号 Q003。使用 [Wikimedia Commons 文件页](https://commons.wikimedia.org/wiki/File:朱耷古梅图轴.jpg)所标公有领域图像的库内预览，原作题识另据[故宫著录](#s33)。
 - 《秋山图》轴，上海博物馆藏，库号 Q037。使用 [Wikimedia Commons 文件页](https://commons.wikimedia.org/wiki/File:朱耷_秋山图轴.jpg)所标公有领域图像的库内缩放预览。
 - 《鱼石图》轴，The Metropolitan Museum of Art，1989.363.137，库号 Q050。使用[馆方公有领域图像](https://www.metmuseum.org/art/collection/search/41491)的库内预览。
-- [图像来源表](../data/images.csv)可按路径查原链接。正文图片沿用原有文件，未另行裁切、复原或改色。其他作品和文献只链接到相应出处。网页上可查看的图像并不都采用同一种许可。
+- [图像来源表](../data/images.csv)可按路径查原链接。正文书画图版沿用原有文件，未另行裁切、复原或改色。其他作品和文献只链接到相应出处。网页上可查看的图像并不都采用同一种许可。
 
 本次整理于 2026 年 12 月 29 日。编号对应本目录的考证条目，与[作品库编号](../data/works.csv)分开。
