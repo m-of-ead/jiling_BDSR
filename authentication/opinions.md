@@ -1132,3 +1132,519 @@ BL84D1.b展页附注　｜　[MG3 山水花鸟书法册，十六页之一](https
 
 蕨瓜图成交报道　｜　[PB1 争议八大山人拍出九百多万](https://www.thepaper.cn/newsDetail_forward_4610201?commTag=true)
 
+## A095
+
+**金冈酉三 · 作者 · 肯定**　署名研究　｜　金冈遗稿
+
+[C056 清傳綮寫生冊](works-04.md#entry-c056)　[原始条目](https://digitalarchive.npm.gov.tw/Collection/Detail?dep=P&id=4734)
+
+台北故宫传綮旧款写生册。明确视为传綮僧籍时期、三十四岁所作的罕见早期册。
+
+属明确接受归属，未作全册逐开辨伪。
+
+印刷448–447页，写生册段　｜　[JN1 八大山人の贋作](https://www.andrew.ac.jp/soken/pdf_5-1/ningen45.pdf)
+
+## A096
+
+**金冈酉三 · 作者 · 否定**　署名研究　｜　金冈遗稿
+
+[C055 清朱耷寫生冊](works-04.md#entry-c055)　[原始条目](https://digitalarchive.npm.gov.tw/Collection/Detail/29856?dep=P)
+
+《艺苑遗珍》清初三僧，辛巳十二页，首开一鱼与涉事。以首开白文八大山人印等问题，排除为真作。
+
+据旧图版。文中此处不足以单定张大千执笔。
+
+印刷409–408页，图30A，图版411–410页　｜　[JN1 八大山人の贋作](https://www.andrew.ac.jp/soken/pdf_5-1/ningen45.pdf)
+
+## A097
+
+**金冈酉三 · 版本 · 款书受疑，版本待核**　署名研究　｜　金冈遗稿
+
+[C061 清朱耷長江萬里圖卷](works-04.md#entry-c061)　[原始条目](https://digitalarchive.npm.gov.tw/Collection/Detail/19184?dep=P)
+
+己卯初秋写长江万里图，馆录可得神仙、遙屬二印。作者认为图31B的款书不合朱耷该龄笔性。另一本可能同构，须查可得神仙与遙屬二印。
+
+图版较小，暂不判馆藏画心。己卯按1699，异记1689另核。
+
+印刷409–408页，图31A、B　｜　[JN1 八大山人の贋作](https://www.andrew.ac.jp/soken/pdf_5-1/ningen45.pdf)
+
+## A098
+
+**金冈酉三 · 版本 · 疑而未决**　署名研究　｜　金冈遗稿
+
+[C059 清朱耷東坡朝雲圖軸](works-04.md#entry-c059)　[原始条目](https://digitalarchive.npm.gov.tw/Collection/Detail/19116?dep=P)
+
+台北横幅与新加坡竖本。对图32持疑，指出两本笔迹不同。
+
+原图待复核。图33的伪印意见限X46。
+
+印刷409–408页，图32A、B与33　｜　[JN1 八大山人の贋作](https://www.andrew.ac.jp/soken/pdf_5-1/ningen45.pdf)
+
+## A099
+
+**金冈酉三 · 印鉴 · 伪印**　署名研究　｜　金冈遗稿
+
+[X46 东坡朝云图（新加坡竖本）](comparison-02.md#entry-x46)　[原始条目](https://www.andrew.ac.jp/soken/pdf_5-1/ningen45.pdf)
+
+新加坡竖本。据图33C接近原大的印影认定为伪印。并指出两本笔迹异手。
+
+勿外推台北横本或直接判整幅。
+
+图33A–C　｜　[JN1 八大山人の贋作](https://www.andrew.ac.jp/soken/pdf_5-1/ningen45.pdf)
+
+## A100
+
+**金冈酉三 · 作者 · 否定**　署名研究　｜　金冈遗稿
+
+[X04 大涤草堂图（日本永原织造旧藏）](comparison-01.md#entry-x04)　[原始条目](https://fh.pku.edu.cn/docs/2018-11/20181108110713235080.pdf)
+
+日本永原旧藏版本。作者据亲见与印款比较判断为伪。
+
+所谓仿者自承属于听闻，另一本分查。
+
+印刷401–398页，图35、39A、B　｜　[JN1 八大山人の贋作](https://www.andrew.ac.jp/soken/pdf_5-1/ningen45.pdf)
+
+## A101
+
+**金冈酉三 · 作者 · 肯定**　署名研究　｜　金冈鱼图
+
+[X32 画鱼图轴（王方宇藏本）](comparison-01.md#entry-x32)　[原始条目](https://www.andrew.ac.jp/soken/pdf_5-1/ningen45.pdf)
+
+王方宇藏甲戌鱼轴。取为同图比较的真本。
+
+先核王藏图版及尺寸。
+
+印刷439–438页，图1　｜　[JN1 八大山人の贋作](https://www.andrew.ac.jp/soken/pdf_5-1/ningen45.pdf)
+
+## A102
+
+**金冈酉三 · 作者 · 否定**　署名研究　｜　金冈鱼图
+
+[X33 画鱼图轴（展卖会本）](comparison-01.md#entry-x33)　[原始条目](https://www.andrew.ac.jp/soken/pdf_5-1/ningen45.pdf) · [X34 画鱼图轴（香港图集本）](comparison-01.md#entry-x34)　[原始条目](https://www.andrew.ac.jp/soken/pdf_5-1/ningen45.pdf) · [X35 画鱼图轴（白龙山人题签本）](comparison-02.md#entry-x35)　[原始条目](https://www.andrew.ac.jp/soken/pdf_5-1/ningen45.pdf)
+
+展卖、图集、商人借观三种出处。列作王藏鱼图的摹本。
+
+各出处暂列，不保证对应三件不同实物，更不能并入同年拍品。
+
+印刷439–438页，图2及其前后　｜　[JN1 八大山人の贋作](https://www.andrew.ac.jp/soken/pdf_5-1/ningen45.pdf)
+
+## A103
+
+**谢稚柳 · 作者 · 肯定**　署名研究　｜　谢氏水仙
+
+[X24 水仙卷（石涛跋本）](comparison-01.md#entry-x24)　[原始条目](https://www.sohu.com/a/447080344_120056146)
+
+水仙卷，附石涛跋。认可画心，另查题跋纪年。
+
+同题文转载，不套入水仙轴。
+
+五是年月，水仙段　｜　[V08 论书画鉴别](https://www.sohu.com/a/447080344_120056146)
+
+## A104
+
+**谢稚柳 · 断代 · 跋年有矛盾**　署名研究　｜　谢氏水仙
+
+[X24 水仙卷（石涛跋本）](comparison-01.md#entry-x24)　[原始条目](https://www.sohu.com/a/447080344_120056146)
+
+丁丑跋与悼亡语意。丁丑时画家仍在世，不能用此跋为画心定年。
+
+比较两文所指题跋后再并本。
+
+五是年月，另参朱文图6　｜　[V08 论书画鉴别](https://www.sohu.com/a/447080344_120056146) · [ZL1 石涛与八大山人相关作品辨析](https://fh.pku.edu.cn/docs/2018-11/20181108110713235080.pdf)
+
+## A105
+
+**孙欣 · 作者 · 否定**　学术转述　｜　孙欣双胞
+
+[X25 月光饼子图（北京文物商店本）](comparison-01.md#entry-x25)　[原始条目](https://www.bdsrwxg.com/index.php?a=index&aid=42&c=View&m=home)
+
+北京文物商店旧藏。记作摹本。
+
+未明言张仿，不能据题名指认D0012。
+
+鉴伪段，双胞案　｜　[V23 八大山人书画鉴伪及市场行情](https://www.bdsrwxg.com/index.php?a=index&aid=42&c=View&m=home)
+
+## A106
+
+**孙欣 · 作者 · 肯定**　学术转述　｜　孙欣双胞
+
+[Q008 瓜月图](works-01.md#entry-q008)　[原始条目](https://www.shanghaimuseum.net/mu/frontend/pg/m/article/id/CI00166687)
+
+哈佛瓜月轴。述福格藏本为真，对应哈佛1964.94的可能性高。
+
+福格与萨克勒名称有别，尚缺图号闭合。
+
+鉴伪段，双胞案　｜　[V23 八大山人书画鉴伪及市场行情](https://www.bdsrwxg.com/index.php?a=index&aid=42&c=View&m=home)
+
+## A107
+
+**网络异议作者待核 · 作者 · 质疑**　转载异议　｜　瓜月网文
+
+[Q008 瓜月图](works-01.md#entry-q008)　[原始条目](https://www.shanghaimuseum.net/mu/frontend/pg/m/article/id/CI00166687)
+
+哈佛本。从印记提出张仿疑问。
+
+未获原作者及等大印蜕，保留异议，不能据此改归。
+
+瓜月图三印段　｜　[GM1 哈佛八大山人瓜月图的玄机](https://www.fanshouji.com/ha-fo-ba-da-shan-ren-gua-yue-tu-de-xuan-ji/)
+
+## A108
+
+**孙欣 · 作者 · 否定**　署名评论　｜　孙欣张仿
+
+[X26 鳜鱼图（湖南省博物馆本）](comparison-01.md#entry-x26)　[原始条目](https://www.bdsrwxg.com/index.php?a=index&aid=42&c=View&m=home) · [X27 瓜果图（天津艺术博物馆本）](comparison-01.md#entry-x27)　[原始条目](https://www.bdsrwxg.com/index.php?a=index&aid=42&c=View&m=home) · [X28 合作山水轴（辽宁省博物馆本）](comparison-01.md#entry-x28)　[原始条目](https://www.bdsrwxg.com/index.php?a=index&aid=42&c=View&m=home)
+
+湖南鳜鱼、天津瓜果、辽宁合作山水。归为张大千仿作。
+
+须查馆号和1995年展品目录。
+
+鉴伪段，张大千一段　｜　[V23 八大山人书画鉴伪及市场行情](https://www.bdsrwxg.com/index.php?a=index&aid=42&c=View&m=home)
+
+## A109
+
+**傅申（孙欣转述） · 作者 · 否定**　学术转述　｜　傅申转引
+
+[X29 松竹梅三友图轴（傅申所论本）](comparison-01.md#entry-x29)　[原始条目](https://www.bdsrwxg.com/index.php?a=index&aid=42&c=View&m=home) · [X30 大涤草堂图轴（傅申所论本）](comparison-01.md#entry-x30)　[原始条目](https://www.bdsrwxg.com/index.php?a=index&aid=42&c=View&m=home)
+
+三友轴及大涤轴。列为张大千仿作。
+
+缺原文图版，先不并X04、X06、X07。
+
+转引《沈阳的大千画》　｜　[V23 八大山人书画鉴伪及市场行情](https://www.bdsrwxg.com/index.php?a=index&aid=42&c=View&m=home)
+
+## A110
+
+**萧鸿鸣 · 作者 · 肯定**　署名评论　｜　孤松采访
+
+[Q093 孤松图](works-02.md#entry-q093)　[原始条目](https://www.bdsrjng.cn/products_details/9.html)
+
+纪念馆藏本，受访者称2008年亲见。受访者明确认可馆藏版本。
+
+馆长所证未流失不另算鉴定。未见可靠年款。
+
+两张孤松图的疑问　｜　[XH1 两张《孤松图》的疑问](https://news.sina.com.cn/c/2009-08-20/104418475418.shtml)
+
+## A111
+
+**萧鸿鸣 · 作者 · 否定**　署名评论　｜　孤松采访
+
+[X31 孤松图（上海拍卖本）](comparison-01.md#entry-x31)　[原始条目](https://news.sina.com.cn/c/2009-08-20/104418475418.shtml)
+
+2009年上海拍品。据送鉴照片否定。
+
+未获现场实物鉴定或确定拍号。
+
+同节，收到照片之后　｜　[XH1 两张《孤松图》的疑问](https://news.sina.com.cn/c/2009-08-20/104418475418.shtml)
+
+## A112
+
+**高居翰 · 作者 · 肯定**　署名研究　｜　高氏南昌
+
+[Q009 鱼鸭图](works-01.md#entry-q009)　[原始条目](https://www.shanghaimuseum.net/mu/frontend/pg/m/article/id/CI00001029)
+
+上海博物馆手卷，由群鱼过渡群鸭，末段睡鸭。明确记为真，细述大小布置及勾线。
+
+尚缺可定位的入藏前材料。
+
+南昌笔记50，MLG图35　｜　[JC1 CLP 161，1986年南昌观展笔记](https://www.jamescahill.info/the-writings-of-james-cahill/cahill-lectures-and-papers/75-clp-161-2005)
+
+## A113
+
+**高居翰，转述方闻、刘九庵 · 范围 · 前画受疑，书法另论**　学术转述　｜　高氏南昌
+
+[C002 行草书桃花源记卷](works-04.md#entry-c002)　[原始条目](https://www.dpm.org.cn/collection/handwriting/230446.html)
+
+无款印的桃源画段，另见1696年书。方、刘否定所见无款画段归朱耷，书法获正面评价。故宫现录前画无名氏。
+
+笔记未标馆号，待与新00087156逐段比图。
+
+第58条及后补记　｜　[JC1 CLP 161，1986年南昌观展笔记](https://www.jamescahill.info/the-writings-of-james-cahill/cahill-lectures-and-papers/75-clp-161-2005)
+
+## A114
+
+**弗利尔美术馆 · 装配 · 后补**　馆方辨伪　｜　竹石补绘
+
+[Q022 竹石小鸟图](works-01.md#entry-q022)　[原始条目](https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1998.48/)
+
+现装本右边约三分之一。张大千在20世纪50年代初购得画后认为原作曾更大，补绘右侧。
+
+按说明划分约数，不充作精确接缝。
+
+Label Text，F1998.48　｜　[FR3 F1998.48](https://asia-archive.si.edu/object/F1998.48/)
+
+## A115
+
+**弗利尔美术馆 · 作者 · 肯定**　馆方辨伪　｜　竹石补绘
+
+[Q022-core 馆方所指朱耷原画部分，现幅约三分之二](components-02.md#entry-q022-core)　[原始条目](https://asia-archive.si.edu/object/F1998.48/)
+
+原有部分约占现幅三分之二。归朱耷。
+
+只认此范围，未独立查验纸缝。
+
+Label Text，F1998.48　｜　[FR3 F1998.48](https://asia-archive.si.edu/object/F1998.48/)
+
+## A116
+
+**弗利尔美术馆 · 作者 · 改归**　馆方辨伪　｜　竹石补绘
+
+[Q022-right 现幅右侧约三分之一的补绘](components-02.md#entry-q022-right)　[原始条目](https://asia-archive.si.edu/object/F1998.48/)
+
+现幅右侧约三分之一。归张大千补绘。
+
+与整幅临仿分开。
+
+Label Text，F1998.48　｜　[FR3 F1998.48](https://asia-archive.si.edu/object/F1998.48/)
+
+## A117
+
+**安明远 · 作者 · 肯定**　署名评论　｜　弗利尔对照
+
+[Q109 花鸟虫鱼图（十一开）](works-02.md#entry-q109)　[原始条目](https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1955.21a-n/)
+
+一页书法、十开画，1955年纽约购入。明确称真，限朱耷所作部分。对页十开书归法翊。
+
+七页有印为归属依据，十页不作朱耷书。馆方同源。
+
+谈1998年以前藏品，F1955.21a-n　｜　[FR4 专访美国弗利尔美术馆中国书画策展人安明远](https://artouch.com/gumeishu/gumeishu_report/content-223594.html) · [FR1 F1955.21a-n](https://asia-archive.si.edu/object/F1955.21a-n/) · [FR2 F1991.7a-s](https://asia-archive.si.edu/object/F1991.7a-s/)
+
+## A118
+
+**弗利尔美术馆 · 范围 · 区分仿册与后跋**　馆方辨伪　｜　弗利尔对照
+
+[VA002 仿八大山人花鸟虫鱼册](comparison-01.md#entry-va002)　[原始条目](https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1991.7a-s/)
+
+张大千和庄严跋。按馆录，张氏自跋为1950年以后，庄严跋为1966年，两跋均真。
+
+跋真不能证前画真。
+
+F1991.7a-s 馆方著录，colophon 两条　｜　[MG2 Forgeries of Bada Shanren album](https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1991.7a-s/) · [FR2 F1991.7a-s](https://asia-archive.si.edu/object/F1991.7a-s/)
+
+## A119
+
+**南开大学所刊序文 · 作者 · 支持**　署名研究　｜　河上花序
+
+[Q052 河上花图](works-01.md#entry-q052)　[原始条目](https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00166661)
+
+天津本47×1292.5厘米，河上花歌与丁丑款。按朱耷代表作讨论本卷及自书诗的整体关系。
+
+接受归属，未作专题排伪。
+
+开篇及画、诗、书分析　｜　[NK1 八大山人《河上花图卷》序](https://art.nankai.edu.cn/2013/0630/c11137a112361/page.htm)
+
+## A120
+
+**王方宇 · 著录 · 编年参照**　署名研究　｜　王氏编年
+
+[Q052 河上花图](works-01.md#entry-q052)　[原始条目](https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00166661)
+
+天津河上花歌。收入书法年表。
+
+只作卷后书法的编年旁证。
+
+附表第45项　｜　[W02 八大山人的书法](https://www.cuhk.edu.hk/ics/journal/articles/v15p479.pdf)
+
+## A121
+
+**王方宇 · 著录 · 编年参照**　署名研究　｜　王氏编年
+
+[C056 清傳綮寫生冊](works-04.md#entry-c056)　[原始条目](https://digitalarchive.npm.gov.tw/Collection/Detail?dep=P&id=4734)
+
+台北传綮册。早期书迹进入编年表。
+
+两条同册，不能计两件。
+
+附表第1、2项　｜　[W02 八大山人的书法](https://www.cuhk.edu.hk/ics/journal/articles/v15p479.pdf)
+
+## A122
+
+**王方宇 · 版本 · 旧藏本待比**　署名研究　｜　王氏编年
+
+[C062 明朱耷題畫詩軸](works-04.md#entry-c062)　[原始条目](https://digitalarchive.npm.gov.tw/Collection/Detail/34933?dep=P)
+
+辛亥腊尽，青山白社梦归时。王氏旧藏本与台北本可按款及印对照。
+
+先核图及来源，不能据同诗合并。
+
+附表第3项及图33　｜　[W02 八大山人的书法](https://www.cuhk.edu.hk/ics/journal/articles/v15p479.pdf)
+
+## A123
+
+**王方宇 · 版本 · 四轴至多一真**　署名研究　｜　王氏艺韫
+
+[C057 清朱耷行書藝韞帖軸](works-04.md#entry-c057)　[原始条目](https://digitalarchive.npm.gov.tw/Collection/Detail/18953?dep=P)
+
+艺韫多材帖，轴与扇分开。列四个轴本，认为至多一真，未明指可信者。
+
+季刊本须比馆号，不能单判台北本。
+
+491–492页图27、28及附表63　｜　[W02 八大山人的书法](https://www.cuhk.edu.hk/ics/journal/articles/v15p479.pdf)
+
+## A124
+
+**饶宗颐 · 作者 · 支持**　署名研究　｜　饶氏甲子
+
+[I0068 个山杂画册](lots-06.md#entry-i0068)　[原始条目](https://www.sothebys.com/en/buy/auction/2026/stroke-of-zen-an-exquisite-masterwork-of-miscellaneous-subjects-by-bada-shanren/ba-da-shan-ren-ge-shan-za-ce-bada-shanren-album-of)
+
+陈文希旧藏甲子九开，九题依次可勾稽。将题画诗与画册合论，按八大作品释读。
+
+旧文指认的是陈藏九开。早期藏源有异，不替拍卖方其他断语背书。
+
+527–529页与图三　｜　[JR1 八大山人《世说诗》解，兼记其甲子花鸟册](https://www.cuhk.edu.hk/ics/journal/articles/v15p519.pdf#page=9) · [GS1 个山杂画册](https://www.sothebys.com/en/buy/auction/2026/stroke-of-zen-an-exquisite-masterwork-of-miscellaneous-subjects-by-bada-shanren/ba-da-shan-ren-ge-shan-za-ce-bada-shanren-album-of)
+
+## A125
+
+**王方宇 · 著录 · 编年参照**　署名研究　｜　王氏编年
+
+[I0068 个山杂画册](lots-06.md#entry-i0068)　[原始条目](https://www.sothebys.com/en/buy/auction/2026/stroke-of-zen-an-exquisite-masterwork-of-miscellaneous-subjects-by-bada-shanren/ba-da-shan-ren-ge-shan-za-ce-bada-shanren-album-of)
+
+陈文希甲子九页，蕉页及方印。同册可见个山署款与八大山人白文方印。
+
+与北京六开另记，方印不归屐形印。
+
+附表7与1996年第36页　｜　[W02 八大山人的书法](https://www.cuhk.edu.hk/ics/journal/articles/v15p479.pdf) · [W06 八大山人的屐形印](https://www.dpm.org.cn/Uploads/pdf/1509/T00036_00.pdf)
+
+## A126
+
+**嘉德拍卖图录 · 印鉴 · 印款取样待查**　拍卖图录转述　｜　嘉德牡丹
+
+[D0281 牡丹蕉石图](lots-06.md#entry-d0281)　[原始条目](https://amma.artron.net/observation_shownews.php?newid=1156000)
+
+癸亥重五前日，驴款、驴屋人屋印。引《中国书画家印鉴款识》第270页印46、款51。
+
+先核原页及旧寄存记录。
+
+2705号，著录及说明　｜　[GD3 牡丹蕉石图](https://www.artauctioner.com/web/auction/dL2641603100012)
+
+## A127
+
+**王方宇（张志雄转述） · 作者 · 否定**　学术转述　｜　赝本摘述
+
+[X36 睡鸟图轴](comparison-02.md#entry-x36)　[原始条目](https://xueqiu.com/1791024341/230055245) · [X37 鱼图轴（壬午款）](comparison-02.md#entry-x37)　[原始条目](https://xueqiu.com/1791024341/230055245)
+
+睡鸟轴及壬午鱼轴。转述称笔墨、构图、书法均可辨。
+
+待核原刊图号及第九集的年款。
+
+神州国光集段，第7及9集　｜　[W08 《八大山人书画的赝本》相关摘述](https://xueqiu.com/1791024341/230055245) · [W03 八大山人书画的赝本](https://tl.zxhsd.com/kgsm/ts/big5/2025/08/19/6647904.shtml)
+
+## A128
+
+**王方宇（张志雄转述） · 作者 · 否定**　学术转述　｜　赝本摘述
+
+[X38 山水册（鲁岱旧藏）](comparison-02.md#entry-x38)　[原始条目](https://xueqiu.com/1791024341/230055245)
+
+山水十一幅。称书画印皆不合。
+
+一个册本，不能另计十一件。
+
+1934年鲁岱册段　｜　[W08 《八大山人书画的赝本》相关摘述](https://xueqiu.com/1791024341/230055245) · [W03 八大山人书画的赝本](https://tl.zxhsd.com/kgsm/ts/big5/2025/08/19/6647904.shtml)
+
+## A129
+
+**王方宇（张志雄转述） · 作者 · 否定**　学术转述　｜　赝本摘述
+
+[X39 湖石翠禽图轴（邵编本）](comparison-02.md#entry-x39)　[原始条目](https://xueqiu.com/1791024341/230055245) · [X40 蕉蝉图页（邵编本）](comparison-02.md#entry-x40)　[原始条目](https://xueqiu.com/1791024341/230055245)
+
+图12轴、19页。转述为张大千自承所作。
+
+转述链长，未见自述原件。
+
+邵洛羊编本段　｜　[W08 《八大山人书画的赝本》相关摘述](https://xueqiu.com/1791024341/230055245) · [W03 八大山人书画的赝本](https://tl.zxhsd.com/kgsm/ts/big5/2025/08/19/6647904.shtml)
+
+## A130
+
+**王方宇（张志雄转述） · 印鉴 · 一印待核**　学术转述　｜　赝本摘述
+
+[X41 孔雀图（方印存疑本）](comparison-02.md#entry-x41)　[原始条目](https://xueqiu.com/1791024341/230055245)
+
+白文八大山人方印。保留印式疑问。
+
+不能据一印否定画心。
+
+同文同形印段　｜　[W08 《八大山人书画的赝本》相关摘述](https://xueqiu.com/1791024341/230055245) · [W03 八大山人书画的赝本](https://tl.zxhsd.com/kgsm/ts/big5/2025/08/19/6647904.shtml)
+
+## A131
+
+**王方宇（张志雄转述） · 作者 · 否定**　学术转述　｜　赝本摘述
+
+[X42 行书四箴轴（精品录本）](comparison-02.md#entry-x42)　[原始条目](https://xueqiu.com/1791024341/230055245)
+
+四箴轴，与X43同款日。论走笔迟滞及真赏、八大山人、何园三印。
+
+未证与馆藏或D0125同本。
+
+精品录图14段　｜　[W08 《八大山人书画的赝本》相关摘述](https://xueqiu.com/1791024341/230055245) · [W03 八大山人书画的赝本](https://tl.zxhsd.com/kgsm/ts/big5/2025/08/19/6647904.shtml)
+
+## A132
+
+**王方宇（张志雄转述） · 印鉴 · 对照**　学术转述　｜　赝本摘述
+
+[X43 行书四箴（小字册本）](comparison-02.md#entry-x43)　[原始条目](https://xueqiu.com/1791024341/230055245)
+
+同日不同印群。据述真赏两钤及可得神仙、十得、拾得、何园合用作比。
+
+仅据转述，不作为标准。
+
+《艺苑掇英》第17期小字本　｜　[W08 《八大山人书画的赝本》相关摘述](https://xueqiu.com/1791024341/230055245) · [W03 八大山人书画的赝本](https://tl.zxhsd.com/kgsm/ts/big5/2025/08/19/6647904.shtml)
+
+## A133
+
+**王方宇（张志雄转述） · 作者 · 否定**　学术转述　｜　赝本摘述
+
+[X44 曝衣遍天下轴](comparison-02.md#entry-x44)　[原始条目](https://xueqiu.com/1791024341/230055245)
+
+曝衣遍天下轴。据述借自邵陵七夕诗卷拓本，归入张仿。
+
+须查启功藏本与天津瓜果书段。
+
+李初梨图41段　｜　[W08 《八大山人书画的赝本》相关摘述](https://xueqiu.com/1791024341/230055245) · [W03 八大山人书画的赝本](https://tl.zxhsd.com/kgsm/ts/big5/2025/08/19/6647904.shtml)
+
+## A134
+
+**王方宇（张志雄转述） · 作者 · 否定**　学术转述　｜　赝本摘述
+
+[X45 月光饼子图（精品录本）](comparison-02.md#entry-x45)　[原始条目](https://xueqiu.com/1791024341/230055245)
+
+月光饼子图。称为摹本，举哈佛本作比。
+
+与孙欣所指北京本、翰海拍品分存。
+
+精品录图55段　｜　[W08 《八大山人书画的赝本》相关摘述](https://xueqiu.com/1791024341/230055245) · [W03 八大山人书画的赝本](https://tl.zxhsd.com/kgsm/ts/big5/2025/08/19/6647904.shtml)
+
+## A135
+
+**金冈酉三 · 作者 · 肯定**　署名研究　｜　金冈遗稿
+
+[X47 墨荷图](comparison-02.md#entry-x47)　[原始条目](https://www.andrew.ac.jp/soken/pdf_5-1/ningen45.pdf)
+
+兰千山馆墨荷，《清初三僧》第4件。认为该图录所收六件朱耷名下作品中仅此图可列真迹。
+
+只记录文章所述藏地，不推断今日归属。
+
+印刷408页，松鹿图段末　｜　[JN1 八大山人の贋作](https://www.andrew.ac.jp/soken/pdf_5-1/ningen45.pdf)
+
+## A136
+
+**金冈酉三 · 版本 · 款记受疑**　署名研究　｜　金冈遗稿
+
+[X48 山水图](comparison-02.md#entry-x48)　[原始条目](https://www.andrew.ac.jp/soken/pdf_5-1/ningen45.pdf)
+
+山水款记。就款记而论难信。
+
+未识馆号，未外推画心。
+
+印刷408页，第2件　｜　[JN1 八大山人の贋作](https://www.andrew.ac.jp/soken/pdf_5-1/ningen45.pdf)
+
+## A137
+
+**金冈酉三 · 作者 · 质疑**　署名研究　｜　金冈遗稿
+
+[X49 松鹿图](comparison-02.md#entry-x49)　[原始条目](https://www.andrew.ac.jp/soken/pdf_5-1/ningen45.pdf)
+
+清初三僧松鹿图。按印刷图判断不佳。
+
+未见原件，不指派给同名馆藏。
+
+印刷408页，第3件　｜　[JN1 八大山人の贋作](https://www.andrew.ac.jp/soken/pdf_5-1/ningen45.pdf)
+

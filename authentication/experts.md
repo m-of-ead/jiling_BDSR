@@ -11,6 +11,8 @@
 - [W03 八大山人书画的赝本](https://tl.zxhsd.com/kgsm/ts/big5/2025/08/19/6647904.shtml)　《故宫文物月刊》第107期，1992年2月；保利引100–136页（书目及局部转引）。2025年上海书画出版社《白眼与诳语》目录第24篇。页码未核原刊。逐件论断随实际引文标级。 [辅助出处](https://www.polyauction.com.hk/sc/lot/ALBUM-OF-LANDSCAPE-BIRD-AND-FLOWER)
 - [W04 两部八大山人书中书画的真伪问题——同形异本](https://tl.zxhsd.com/kgsm/ts/big5/2025/08/19/6647904.shtml)　《白眼与诳语》第25篇，ISBN 9787547935088（书目与综述）。综述提出并排比较周士心、赖恬昌两书同形版本。不据书名自动归真或判伪。 [辅助出处](https://www.bdsrwxg.com/index.php?a=index&aid=264&c=View&m=home)
 - [W05 《荷花芦雁图》鉴定手稿与展览访谈](https://post.smzdm.com/p/alxdm5ro/)　1991年5月30日、6月7日手稿，访谈转录（手稿节录）。等大图像、题字距离、印迹和装裱的比较。访谈与展览属于同一资料链。 [辅助出处](https://fuqiumeng.com/viewing-room/8-authentic-or-forgery-how-does-a-chinese-connoisseur-fangyu-wangs-research-on-bada-shanren/)
+- [W06 八大山人的屐形印](https://www.dpm.org.cn/Uploads/pdf/1509/T00036_00.pdf)　《故宫博物院院刊》1996年第2期，起页36（作者论文）。区分印式、尺寸与印面破损。使用期另对读W01图7和图8。
+- [W08 《八大山人书画的赝本》相关摘述](https://xueqiu.com/1791024341/230055245)　2022年网络文章，原刊待校（二手摘述）。图号多指被评论的出版物，须与王文插图号分栏。涉及张大千者亦属转述。
 
 | 材料 | 对象 | 议题与证据性质 | 内容和限制 |
 | --- | --- | --- | --- |
@@ -47,11 +49,25 @@
 | [A080](opinions.md#a080) | [C057 清朱耷行書藝韞帖軸](works-04.md#entry-c057) | 版本 · 书信转引 | 有同形异本，待查。无明确判伪。 |
 | [A081](opinions.md#a081) | [C059 清朱耷東坡朝雲圖軸](works-04.md#entry-c059) | 版本 · 书信转引 | 提示同形异本。须核旧图录，不能径指本轴为伪。 |
 | [A082](opinions.md#a082) | [C060 清朱耷草書詩軸](works-04.md#entry-c060) | 版本 · 书信转引 | 提示同形异本。须比对旧图。 |
+| [A120](opinions.md#a120) | [Q052 河上花图](works-01.md#entry-q052) | 著录 · 署名研究 | 收入书法年表。只作卷后书法的编年旁证。 |
+| [A121](opinions.md#a121) | [C056 清傳綮寫生冊](works-04.md#entry-c056) | 著录 · 署名研究 | 早期书迹进入编年表。两条同册，不能计两件。 |
+| [A122](opinions.md#a122) | [C062 明朱耷題畫詩軸](works-04.md#entry-c062) | 版本 · 署名研究 | 王氏旧藏本与台北本可按款及印对照。先核图及来源，不能据同诗合并。 |
+| [A123](opinions.md#a123) | [C057 清朱耷行書藝韞帖軸](works-04.md#entry-c057) | 版本 · 署名研究 | 列四个轴本，认为至多一真，未明指可信者。季刊本须比馆号，不能单判台北本。 |
+| [A125](opinions.md#a125) | [I0068 个山杂画册](lots-06.md#entry-i0068) | 著录 · 署名研究 | 同册可见个山署款与八大山人白文方印。与北京六开另记，方印不归屐形印。 |
+| [A127](opinions.md#a127) | [X36 睡鸟图轴](comparison-02.md#entry-x36) · [X37 鱼图轴（壬午款）](comparison-02.md#entry-x37) | 作者 · 学术转述 | 转述称笔墨、构图、书法均可辨。待核原刊图号及第九集的年款。 |
+| [A128](opinions.md#a128) | [X38 山水册（鲁岱旧藏）](comparison-02.md#entry-x38) | 作者 · 学术转述 | 称书画印皆不合。一个册本，不能另计十一件。 |
+| [A129](opinions.md#a129) | [X39 湖石翠禽图轴（邵编本）](comparison-02.md#entry-x39) · [X40 蕉蝉图页（邵编本）](comparison-02.md#entry-x40) | 作者 · 学术转述 | 转述为张大千自承所作。转述链长，未见自述原件。 |
+| [A130](opinions.md#a130) | [X41 孔雀图（方印存疑本）](comparison-02.md#entry-x41) | 印鉴 · 学术转述 | 保留印式疑问。不能据一印否定画心。 |
+| [A131](opinions.md#a131) | [X42 行书四箴轴（精品录本）](comparison-02.md#entry-x42) | 作者 · 学术转述 | 论走笔迟滞及真赏、八大山人、何园三印。未证与馆藏或D0125同本。 |
+| [A132](opinions.md#a132) | [X43 行书四箴（小字册本）](comparison-02.md#entry-x43) | 印鉴 · 学术转述 | 据述真赏两钤及可得神仙、十得、拾得、何园合用作比。仅据转述，不作为标准。 |
+| [A133](opinions.md#a133) | [X44 曝衣遍天下轴](comparison-02.md#entry-x44) | 作者 · 学术转述 | 据述借自邵陵七夕诗卷拓本，归入张仿。须查启功藏本与天津瓜果书段。 |
+| [A134](opinions.md#a134) | [X45 月光饼子图（精品录本）](comparison-02.md#entry-x45) | 作者 · 学术转述 | 称为摹本，举哈佛本作比。与孙欣所指北京本、翰海拍品分存。 |
 
 ## 钟银兰
 
 - [Z01 八大山人作品真伪辨析初探](https://www.bdsrwxg.com/index.php?a=index&aid=264&c=View&m=home)　《朵云》1988年总第16期；据保利，重收《八大山人研究大系》卷十第17–25页（书目与综述）。按年排比书画笔墨和印章。具体九开意见见保利转述，未核原刊。 [辅助出处](https://www.polyauction.com.hk/sc/lot/ALBUM-OF-LANDSCAPE-BIRD-AND-FLOWER)
 - [Z02 关于八大山人书画真伪鉴定](https://qsshc.mond.jp/cpaint/china26bada.html)　《八大山人研究大系》卷十（书目与综述）。据研究综述，分别看临摹、仿造与移款。未取得原文，不能据方法直接代判。 [辅助出处](https://www.bdsrwxg.com/index.php?a=index&aid=264&c=View&m=home)
+- [Z03 钟银兰相关论文目录](https://book.douban.com/subject/33431251/)　上海书画出版社，2019，ISBN 9787547916469（仅核目录）。见两幅山水、临蔡邕书卷、作品小议三题，待核是否与卷十两文重收。
 
 | 材料 | 对象 | 议题与证据性质 | 内容和限制 |
 | --- | --- | --- | --- |

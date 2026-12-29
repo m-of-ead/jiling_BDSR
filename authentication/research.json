@@ -1731,6 +1731,801 @@
       "detail": "质疑笔力偏弱，倾向仿作。",
       "caution": "未提供署名及独立报告。成交价不参与判断。",
       "group": "蕨瓜异议"
+    },
+    {
+      "id": "A095",
+      "targets": [
+        "C056"
+      ],
+      "speaker": "金冈酉三",
+      "axis": "作者",
+      "opinion": "肯定",
+      "channel": "署名研究",
+      "refs": [
+        "JN1"
+      ],
+      "locator": "印刷448–447页，写生册段",
+      "basis": "台北故宫传綮旧款写生册",
+      "detail": "明确视为传綮僧籍时期、三十四岁所作的罕见早期册。",
+      "caution": "属明确接受归属，未作全册逐开辨伪。",
+      "group": "金冈遗稿"
+    },
+    {
+      "id": "A096",
+      "targets": [
+        "C055"
+      ],
+      "speaker": "金冈酉三",
+      "axis": "作者",
+      "opinion": "否定",
+      "channel": "署名研究",
+      "refs": [
+        "JN1"
+      ],
+      "locator": "印刷409–408页，图30A，图版411–410页",
+      "basis": "《艺苑遗珍》清初三僧，辛巳十二页，首开一鱼与涉事",
+      "detail": "以首开白文八大山人印等问题，排除为真作。",
+      "caution": "据旧图版。文中此处不足以单定张大千执笔。",
+      "group": "金冈遗稿"
+    },
+    {
+      "id": "A097",
+      "targets": [
+        "C061"
+      ],
+      "speaker": "金冈酉三",
+      "axis": "版本",
+      "opinion": "款书受疑，版本待核",
+      "channel": "署名研究",
+      "refs": [
+        "JN1"
+      ],
+      "locator": "印刷409–408页，图31A、B",
+      "basis": "己卯初秋写长江万里图，馆录可得神仙、遙屬二印",
+      "detail": "作者认为图31B的款书不合朱耷该龄笔性。另一本可能同构，须查可得神仙与遙屬二印。",
+      "caution": "图版较小，暂不判馆藏画心。己卯按1699，异记1689另核。",
+      "group": "金冈遗稿"
+    },
+    {
+      "id": "A098",
+      "targets": [
+        "C059"
+      ],
+      "speaker": "金冈酉三",
+      "axis": "版本",
+      "opinion": "疑而未决",
+      "channel": "署名研究",
+      "refs": [
+        "JN1"
+      ],
+      "locator": "印刷409–408页，图32A、B与33",
+      "basis": "台北横幅与新加坡竖本",
+      "detail": "对图32持疑，指出两本笔迹不同。",
+      "caution": "原图待复核。图33的伪印意见限X46。",
+      "group": "金冈遗稿"
+    },
+    {
+      "id": "A099",
+      "targets": [
+        "X46"
+      ],
+      "speaker": "金冈酉三",
+      "axis": "印鉴",
+      "opinion": "伪印",
+      "channel": "署名研究",
+      "refs": [
+        "JN1"
+      ],
+      "locator": "图33A–C",
+      "basis": "新加坡竖本",
+      "detail": "据图33C接近原大的印影认定为伪印。并指出两本笔迹异手。",
+      "caution": "勿外推台北横本或直接判整幅。",
+      "group": "金冈遗稿"
+    },
+    {
+      "id": "A100",
+      "targets": [
+        "X04"
+      ],
+      "speaker": "金冈酉三",
+      "axis": "作者",
+      "opinion": "否定",
+      "channel": "署名研究",
+      "refs": [
+        "JN1"
+      ],
+      "locator": "印刷401–398页，图35、39A、B",
+      "basis": "日本永原旧藏版本",
+      "detail": "作者据亲见与印款比较判断为伪。",
+      "caution": "所谓仿者自承属于听闻，另一本分查。",
+      "group": "金冈遗稿"
+    },
+    {
+      "id": "A101",
+      "targets": [
+        "X32"
+      ],
+      "speaker": "金冈酉三",
+      "axis": "作者",
+      "opinion": "肯定",
+      "channel": "署名研究",
+      "refs": [
+        "JN1"
+      ],
+      "locator": "印刷439–438页，图1",
+      "basis": "王方宇藏甲戌鱼轴",
+      "detail": "取为同图比较的真本。",
+      "caution": "先核王藏图版及尺寸。",
+      "group": "金冈鱼图"
+    },
+    {
+      "id": "A102",
+      "targets": [
+        "X33",
+        "X34",
+        "X35"
+      ],
+      "speaker": "金冈酉三",
+      "axis": "作者",
+      "opinion": "否定",
+      "channel": "署名研究",
+      "refs": [
+        "JN1"
+      ],
+      "locator": "印刷439–438页，图2及其前后",
+      "basis": "展卖、图集、商人借观三种出处",
+      "detail": "列作王藏鱼图的摹本。",
+      "caution": "各出处暂列，不保证对应三件不同实物，更不能并入同年拍品。",
+      "group": "金冈鱼图"
+    },
+    {
+      "id": "A103",
+      "targets": [
+        "X24"
+      ],
+      "speaker": "谢稚柳",
+      "axis": "作者",
+      "opinion": "肯定",
+      "channel": "署名研究",
+      "refs": [
+        "V08"
+      ],
+      "locator": "五是年月，水仙段",
+      "basis": "水仙卷，附石涛跋",
+      "detail": "认可画心，另查题跋纪年。",
+      "caution": "同题文转载，不套入水仙轴。",
+      "group": "谢氏水仙"
+    },
+    {
+      "id": "A104",
+      "targets": [
+        "X24"
+      ],
+      "speaker": "谢稚柳",
+      "axis": "断代",
+      "opinion": "跋年有矛盾",
+      "channel": "署名研究",
+      "refs": [
+        "V08",
+        "ZL1"
+      ],
+      "locator": "五是年月，另参朱文图6",
+      "basis": "丁丑跋与悼亡语意",
+      "detail": "丁丑时画家仍在世，不能用此跋为画心定年。",
+      "caution": "比较两文所指题跋后再并本。",
+      "group": "谢氏水仙"
+    },
+    {
+      "id": "A105",
+      "targets": [
+        "X25"
+      ],
+      "speaker": "孙欣",
+      "axis": "作者",
+      "opinion": "否定",
+      "channel": "学术转述",
+      "refs": [
+        "V23"
+      ],
+      "locator": "鉴伪段，双胞案",
+      "basis": "北京文物商店旧藏",
+      "detail": "记作摹本。",
+      "caution": "未明言张仿，不能据题名指认D0012。",
+      "group": "孙欣双胞"
+    },
+    {
+      "id": "A106",
+      "targets": [
+        "Q008"
+      ],
+      "speaker": "孙欣",
+      "axis": "作者",
+      "opinion": "肯定",
+      "channel": "学术转述",
+      "refs": [
+        "V23"
+      ],
+      "locator": "鉴伪段，双胞案",
+      "basis": "哈佛瓜月轴",
+      "detail": "述福格藏本为真，对应哈佛1964.94的可能性高。",
+      "caution": "福格与萨克勒名称有别，尚缺图号闭合。",
+      "group": "孙欣双胞"
+    },
+    {
+      "id": "A107",
+      "targets": [
+        "Q008"
+      ],
+      "speaker": "网络异议作者待核",
+      "axis": "作者",
+      "opinion": "质疑",
+      "channel": "转载异议",
+      "refs": [
+        "GM1"
+      ],
+      "locator": "瓜月图三印段",
+      "basis": "哈佛本",
+      "detail": "从印记提出张仿疑问。",
+      "caution": "未获原作者及等大印蜕，保留异议，不能据此改归。",
+      "group": "瓜月网文"
+    },
+    {
+      "id": "A108",
+      "targets": [
+        "X26",
+        "X27",
+        "X28"
+      ],
+      "speaker": "孙欣",
+      "axis": "作者",
+      "opinion": "否定",
+      "channel": "署名评论",
+      "refs": [
+        "V23"
+      ],
+      "locator": "鉴伪段，张大千一段",
+      "basis": "湖南鳜鱼、天津瓜果、辽宁合作山水",
+      "detail": "归为张大千仿作。",
+      "caution": "须查馆号和1995年展品目录。",
+      "group": "孙欣张仿"
+    },
+    {
+      "id": "A109",
+      "targets": [
+        "X29",
+        "X30"
+      ],
+      "speaker": "傅申（孙欣转述）",
+      "axis": "作者",
+      "opinion": "否定",
+      "channel": "学术转述",
+      "refs": [
+        "V23"
+      ],
+      "locator": "转引《沈阳的大千画》",
+      "basis": "三友轴及大涤轴",
+      "detail": "列为张大千仿作。",
+      "caution": "缺原文图版，先不并X04、X06、X07。",
+      "group": "傅申转引"
+    },
+    {
+      "id": "A110",
+      "targets": [
+        "Q093"
+      ],
+      "speaker": "萧鸿鸣",
+      "axis": "作者",
+      "opinion": "肯定",
+      "channel": "署名评论",
+      "refs": [
+        "XH1"
+      ],
+      "locator": "两张孤松图的疑问",
+      "basis": "纪念馆藏本，受访者称2008年亲见",
+      "detail": "受访者明确认可馆藏版本。",
+      "caution": "馆长所证未流失不另算鉴定。未见可靠年款。",
+      "group": "孤松采访"
+    },
+    {
+      "id": "A111",
+      "targets": [
+        "X31"
+      ],
+      "speaker": "萧鸿鸣",
+      "axis": "作者",
+      "opinion": "否定",
+      "channel": "署名评论",
+      "refs": [
+        "XH1"
+      ],
+      "locator": "同节，收到照片之后",
+      "basis": "2009年上海拍品",
+      "detail": "据送鉴照片否定。",
+      "caution": "未获现场实物鉴定或确定拍号。",
+      "group": "孤松采访"
+    },
+    {
+      "id": "A112",
+      "targets": [
+        "Q009"
+      ],
+      "speaker": "高居翰",
+      "axis": "作者",
+      "opinion": "肯定",
+      "channel": "署名研究",
+      "refs": [
+        "JC1"
+      ],
+      "locator": "南昌笔记50，MLG图35",
+      "basis": "上海博物馆手卷，由群鱼过渡群鸭，末段睡鸭",
+      "detail": "明确记为真，细述大小布置及勾线。",
+      "caution": "尚缺可定位的入藏前材料。",
+      "group": "高氏南昌"
+    },
+    {
+      "id": "A113",
+      "targets": [
+        "C002"
+      ],
+      "speaker": "高居翰，转述方闻、刘九庵",
+      "axis": "范围",
+      "opinion": "前画受疑，书法另论",
+      "channel": "学术转述",
+      "refs": [
+        "JC1"
+      ],
+      "locator": "第58条及后补记",
+      "basis": "无款印的桃源画段，另见1696年书",
+      "detail": "方、刘否定所见无款画段归朱耷，书法获正面评价。故宫现录前画无名氏。",
+      "caution": "笔记未标馆号，待与新00087156逐段比图。",
+      "group": "高氏南昌"
+    },
+    {
+      "id": "A114",
+      "targets": [
+        "Q022"
+      ],
+      "speaker": "弗利尔美术馆",
+      "axis": "装配",
+      "opinion": "后补",
+      "channel": "馆方辨伪",
+      "refs": [
+        "FR3"
+      ],
+      "locator": "Label Text，F1998.48",
+      "basis": "现装本右边约三分之一",
+      "detail": "张大千在20世纪50年代初购得画后认为原作曾更大，补绘右侧。",
+      "caution": "按说明划分约数，不充作精确接缝。",
+      "group": "竹石补绘"
+    },
+    {
+      "id": "A115",
+      "targets": [
+        "Q022-core"
+      ],
+      "speaker": "弗利尔美术馆",
+      "axis": "作者",
+      "opinion": "肯定",
+      "channel": "馆方辨伪",
+      "refs": [
+        "FR3"
+      ],
+      "locator": "Label Text，F1998.48",
+      "basis": "原有部分约占现幅三分之二",
+      "detail": "归朱耷。",
+      "caution": "只认此范围，未独立查验纸缝。",
+      "group": "竹石补绘"
+    },
+    {
+      "id": "A116",
+      "targets": [
+        "Q022-right"
+      ],
+      "speaker": "弗利尔美术馆",
+      "axis": "作者",
+      "opinion": "改归",
+      "channel": "馆方辨伪",
+      "refs": [
+        "FR3"
+      ],
+      "locator": "Label Text，F1998.48",
+      "basis": "现幅右侧约三分之一",
+      "detail": "归张大千补绘。",
+      "caution": "与整幅临仿分开。",
+      "group": "竹石补绘"
+    },
+    {
+      "id": "A117",
+      "targets": [
+        "Q109"
+      ],
+      "speaker": "安明远",
+      "axis": "作者",
+      "opinion": "肯定",
+      "channel": "署名评论",
+      "refs": [
+        "FR4",
+        "FR1",
+        "FR2"
+      ],
+      "locator": "谈1998年以前藏品，F1955.21a-n",
+      "basis": "一页书法、十开画，1955年纽约购入",
+      "detail": "明确称真，限朱耷所作部分。对页十开书归法翊。",
+      "caution": "七页有印为归属依据，十页不作朱耷书。馆方同源。",
+      "group": "弗利尔对照"
+    },
+    {
+      "id": "A118",
+      "targets": [
+        "VA002"
+      ],
+      "speaker": "弗利尔美术馆",
+      "axis": "范围",
+      "opinion": "区分仿册与后跋",
+      "channel": "馆方辨伪",
+      "refs": [
+        "MG2",
+        "FR2"
+      ],
+      "locator": "F1991.7a-s 馆方著录，colophon 两条",
+      "basis": "张大千和庄严跋",
+      "detail": "按馆录，张氏自跋为1950年以后，庄严跋为1966年，两跋均真。",
+      "caution": "跋真不能证前画真。",
+      "group": "弗利尔对照"
+    },
+    {
+      "id": "A119",
+      "targets": [
+        "Q052"
+      ],
+      "speaker": "南开大学所刊序文",
+      "axis": "作者",
+      "opinion": "支持",
+      "channel": "署名研究",
+      "refs": [
+        "NK1"
+      ],
+      "locator": "开篇及画、诗、书分析",
+      "basis": "天津本47×1292.5厘米，河上花歌与丁丑款",
+      "detail": "按朱耷代表作讨论本卷及自书诗的整体关系。",
+      "caution": "接受归属，未作专题排伪。",
+      "group": "河上花序"
+    },
+    {
+      "id": "A120",
+      "targets": [
+        "Q052"
+      ],
+      "speaker": "王方宇",
+      "axis": "著录",
+      "opinion": "编年参照",
+      "channel": "署名研究",
+      "refs": [
+        "W02"
+      ],
+      "locator": "附表第45项",
+      "basis": "天津河上花歌",
+      "detail": "收入书法年表。",
+      "caution": "只作卷后书法的编年旁证。",
+      "group": "王氏编年"
+    },
+    {
+      "id": "A121",
+      "targets": [
+        "C056"
+      ],
+      "speaker": "王方宇",
+      "axis": "著录",
+      "opinion": "编年参照",
+      "channel": "署名研究",
+      "refs": [
+        "W02"
+      ],
+      "locator": "附表第1、2项",
+      "basis": "台北传綮册",
+      "detail": "早期书迹进入编年表。",
+      "caution": "两条同册，不能计两件。",
+      "group": "王氏编年"
+    },
+    {
+      "id": "A122",
+      "targets": [
+        "C062"
+      ],
+      "speaker": "王方宇",
+      "axis": "版本",
+      "opinion": "旧藏本待比",
+      "channel": "署名研究",
+      "refs": [
+        "W02"
+      ],
+      "locator": "附表第3项及图33",
+      "basis": "辛亥腊尽，青山白社梦归时",
+      "detail": "王氏旧藏本与台北本可按款及印对照。",
+      "caution": "先核图及来源，不能据同诗合并。",
+      "group": "王氏编年"
+    },
+    {
+      "id": "A123",
+      "targets": [
+        "C057"
+      ],
+      "speaker": "王方宇",
+      "axis": "版本",
+      "opinion": "四轴至多一真",
+      "channel": "署名研究",
+      "refs": [
+        "W02"
+      ],
+      "locator": "491–492页图27、28及附表63",
+      "basis": "艺韫多材帖，轴与扇分开",
+      "detail": "列四个轴本，认为至多一真，未明指可信者。",
+      "caution": "季刊本须比馆号，不能单判台北本。",
+      "group": "王氏艺韫"
+    },
+    {
+      "id": "A124",
+      "targets": [
+        "I0068"
+      ],
+      "speaker": "饶宗颐",
+      "axis": "作者",
+      "opinion": "支持",
+      "channel": "署名研究",
+      "refs": [
+        "JR1",
+        "GS1"
+      ],
+      "locator": "527–529页与图三",
+      "basis": "陈文希旧藏甲子九开，九题依次可勾稽",
+      "detail": "将题画诗与画册合论，按八大作品释读。",
+      "caution": "旧文指认的是陈藏九开。早期藏源有异，不替拍卖方其他断语背书。",
+      "group": "饶氏甲子"
+    },
+    {
+      "id": "A125",
+      "targets": [
+        "I0068"
+      ],
+      "speaker": "王方宇",
+      "axis": "著录",
+      "opinion": "编年参照",
+      "channel": "署名研究",
+      "refs": [
+        "W02",
+        "W06"
+      ],
+      "locator": "附表7与1996年第36页",
+      "basis": "陈文希甲子九页，蕉页及方印",
+      "detail": "同册可见个山署款与八大山人白文方印。",
+      "caution": "与北京六开另记，方印不归屐形印。",
+      "group": "王氏编年"
+    },
+    {
+      "id": "A126",
+      "targets": [
+        "D0281"
+      ],
+      "speaker": "嘉德拍卖图录",
+      "axis": "印鉴",
+      "opinion": "印款取样待查",
+      "channel": "拍卖图录转述",
+      "refs": [
+        "GD3"
+      ],
+      "locator": "2705号，著录及说明",
+      "basis": "癸亥重五前日，驴款、驴屋人屋印",
+      "detail": "引《中国书画家印鉴款识》第270页印46、款51。",
+      "caution": "先核原页及旧寄存记录。",
+      "group": "嘉德牡丹"
+    },
+    {
+      "id": "A127",
+      "targets": [
+        "X36",
+        "X37"
+      ],
+      "speaker": "王方宇（张志雄转述）",
+      "axis": "作者",
+      "opinion": "否定",
+      "channel": "学术转述",
+      "refs": [
+        "W08",
+        "W03"
+      ],
+      "locator": "神州国光集段，第7及9集",
+      "basis": "睡鸟轴及壬午鱼轴",
+      "detail": "转述称笔墨、构图、书法均可辨。",
+      "caution": "待核原刊图号及第九集的年款。",
+      "group": "赝本摘述"
+    },
+    {
+      "id": "A128",
+      "targets": [
+        "X38"
+      ],
+      "speaker": "王方宇（张志雄转述）",
+      "axis": "作者",
+      "opinion": "否定",
+      "channel": "学术转述",
+      "refs": [
+        "W08",
+        "W03"
+      ],
+      "locator": "1934年鲁岱册段",
+      "basis": "山水十一幅",
+      "detail": "称书画印皆不合。",
+      "caution": "一个册本，不能另计十一件。",
+      "group": "赝本摘述"
+    },
+    {
+      "id": "A129",
+      "targets": [
+        "X39",
+        "X40"
+      ],
+      "speaker": "王方宇（张志雄转述）",
+      "axis": "作者",
+      "opinion": "否定",
+      "channel": "学术转述",
+      "refs": [
+        "W08",
+        "W03"
+      ],
+      "locator": "邵洛羊编本段",
+      "basis": "图12轴、19页",
+      "detail": "转述为张大千自承所作。",
+      "caution": "转述链长，未见自述原件。",
+      "group": "赝本摘述"
+    },
+    {
+      "id": "A130",
+      "targets": [
+        "X41"
+      ],
+      "speaker": "王方宇（张志雄转述）",
+      "axis": "印鉴",
+      "opinion": "一印待核",
+      "channel": "学术转述",
+      "refs": [
+        "W08",
+        "W03"
+      ],
+      "locator": "同文同形印段",
+      "basis": "白文八大山人方印",
+      "detail": "保留印式疑问。",
+      "caution": "不能据一印否定画心。",
+      "group": "赝本摘述"
+    },
+    {
+      "id": "A131",
+      "targets": [
+        "X42"
+      ],
+      "speaker": "王方宇（张志雄转述）",
+      "axis": "作者",
+      "opinion": "否定",
+      "channel": "学术转述",
+      "refs": [
+        "W08",
+        "W03"
+      ],
+      "locator": "精品录图14段",
+      "basis": "四箴轴，与X43同款日",
+      "detail": "论走笔迟滞及真赏、八大山人、何园三印。",
+      "caution": "未证与馆藏或D0125同本。",
+      "group": "赝本摘述"
+    },
+    {
+      "id": "A132",
+      "targets": [
+        "X43"
+      ],
+      "speaker": "王方宇（张志雄转述）",
+      "axis": "印鉴",
+      "opinion": "对照",
+      "channel": "学术转述",
+      "refs": [
+        "W08",
+        "W03"
+      ],
+      "locator": "《艺苑掇英》第17期小字本",
+      "basis": "同日不同印群",
+      "detail": "据述真赏两钤及可得神仙、十得、拾得、何园合用作比。",
+      "caution": "仅据转述，不作为标准。",
+      "group": "赝本摘述"
+    },
+    {
+      "id": "A133",
+      "targets": [
+        "X44"
+      ],
+      "speaker": "王方宇（张志雄转述）",
+      "axis": "作者",
+      "opinion": "否定",
+      "channel": "学术转述",
+      "refs": [
+        "W08",
+        "W03"
+      ],
+      "locator": "李初梨图41段",
+      "basis": "曝衣遍天下轴",
+      "detail": "据述借自邵陵七夕诗卷拓本，归入张仿。",
+      "caution": "须查启功藏本与天津瓜果书段。",
+      "group": "赝本摘述"
+    },
+    {
+      "id": "A134",
+      "targets": [
+        "X45"
+      ],
+      "speaker": "王方宇（张志雄转述）",
+      "axis": "作者",
+      "opinion": "否定",
+      "channel": "学术转述",
+      "refs": [
+        "W08",
+        "W03"
+      ],
+      "locator": "精品录图55段",
+      "basis": "月光饼子图",
+      "detail": "称为摹本，举哈佛本作比。",
+      "caution": "与孙欣所指北京本、翰海拍品分存。",
+      "group": "赝本摘述"
+    },
+    {
+      "id": "A135",
+      "targets": [
+        "X47"
+      ],
+      "speaker": "金冈酉三",
+      "axis": "作者",
+      "opinion": "肯定",
+      "channel": "署名研究",
+      "refs": [
+        "JN1"
+      ],
+      "locator": "印刷408页，松鹿图段末",
+      "basis": "兰千山馆墨荷，《清初三僧》第4件",
+      "detail": "认为该图录所收六件朱耷名下作品中仅此图可列真迹。",
+      "caution": "只记录文章所述藏地，不推断今日归属。",
+      "group": "金冈遗稿"
+    },
+    {
+      "id": "A136",
+      "targets": [
+        "X48"
+      ],
+      "speaker": "金冈酉三",
+      "axis": "版本",
+      "opinion": "款记受疑",
+      "channel": "署名研究",
+      "refs": [
+        "JN1"
+      ],
+      "locator": "印刷408页，第2件",
+      "basis": "山水款记",
+      "detail": "就款记而论难信。",
+      "caution": "未识馆号，未外推画心。",
+      "group": "金冈遗稿"
+    },
+    {
+      "id": "A137",
+      "targets": [
+        "X49"
+      ],
+      "speaker": "金冈酉三",
+      "axis": "作者",
+      "opinion": "质疑",
+      "channel": "署名研究",
+      "refs": [
+        "JN1"
+      ],
+      "locator": "印刷408页，第3件",
+      "basis": "清初三僧松鹿图",
+      "detail": "按印刷图判断不佳。",
+      "caution": "未见原件，不指派给同名馆藏。",
+      "group": "金冈遗稿"
     }
   ],
   "sources": [
@@ -2163,6 +2958,226 @@
       "url": "https://bdsrwxg.com/index.php?a=index&aid=290&c=View&m=home",
       "note": "研究方法不替代逐件意见。",
       "additional": "https://www.thepaper.cn/newsDetail_forward_14844317"
+    },
+    {
+      "id": "V10",
+      "author": "饶宗颐主编、朱良志执行主编",
+      "title": "八大山人研究大系·第十卷",
+      "edition": "江西美术出版社，鉴藏、作品真伪等",
+      "level": "仅核目录",
+      "url": "https://qsshc.mond.jp/cpaint/china26bada.html",
+      "note": "按卷十目录顺序录27题，未取得整卷。套书目录题2015，书商分卷日期另列，不强配版次。",
+      "additional": "https://www.sanmin.com.tw/product/index/005772229"
+    },
+    {
+      "id": "V08",
+      "author": "谢稚柳",
+      "title": "论书画鉴别",
+      "edition": "网络转载本，见“五是年月”",
+      "level": "同题转载",
+      "url": "https://www.sohu.com/a/447080344_120056146",
+      "note": "据同题文记水仙卷。未作卷十文字校勘。",
+      "additional": ""
+    },
+    {
+      "id": "V23",
+      "author": "孙欣",
+      "title": "八大山人书画鉴伪及市场行情",
+      "edition": "2006年文章，八大山人文献馆载",
+      "level": "署名文章",
+      "url": "https://www.bdsrwxg.com/index.php?a=index&aid=42&c=View&m=home",
+      "note": "分读第二节的摹本及张仿说与后文的价格记录，不跨段合并同名画。",
+      "additional": ""
+    },
+    {
+      "id": "JN1",
+      "author": "金冈酉三遗稿，林宏作整理",
+      "title": "八大山人の贋作",
+      "edition": "《桃山学院大学人間科学》45，2014年3月，印刷页450至385，逆排",
+      "level": "作者论文",
+      "url": "https://www.andrew.ac.jp/soken/pdf_5-1/ningen45.pdf",
+      "note": "用页脚页码与图号找原文。此系另一篇日文长文，与卷十第6篇分别登记。姓名按卷十中文目录，日文检索文本又见金岡西三。",
+      "additional": "https://ci.nii.ac.jp/ncid/AN1020805X"
+    },
+    {
+      "id": "W06",
+      "author": "王方宇",
+      "title": "八大山人的屐形印",
+      "edition": "《故宫博物院院刊》1996年第2期，起页36",
+      "level": "作者论文",
+      "url": "https://www.dpm.org.cn/Uploads/pdf/1509/T00036_00.pdf",
+      "note": "区分印式、尺寸与印面破损。使用期另对读W01图7和图8。",
+      "additional": ""
+    },
+    {
+      "id": "W07",
+      "author": "史密森学会档案馆藏目录",
+      "title": "Wang Fangyu papers",
+      "edition": "FSA.A1999.36，第4页",
+      "level": "档案清单",
+      "url": "https://sirismm.si.edu/EADpdfs/FSA.A1999.36.pdf#page=4",
+      "note": "Photographic material IV 列26张，另有复照和底片。无逐件题名及论文图号对照。",
+      "additional": ""
+    },
+    {
+      "id": "W08",
+      "author": "张志雄转述王方宇",
+      "title": "《八大山人书画的赝本》相关摘述",
+      "edition": "2022年网络文章，原刊待校",
+      "level": "二手摘述",
+      "url": "https://xueqiu.com/1791024341/230055245",
+      "note": "图号多指被评论的出版物，须与王文插图号分栏。涉及张大千者亦属转述。",
+      "additional": ""
+    },
+    {
+      "id": "Z03",
+      "author": "钟银兰",
+      "title": "钟银兰相关论文目录",
+      "edition": "上海书画出版社，2019，ISBN 9787547916469",
+      "level": "仅核目录",
+      "url": "https://book.douban.com/subject/33431251/",
+      "note": "见两幅山水、临蔡邕书卷、作品小议三题，待核是否与卷十两文重收。",
+      "additional": ""
+    },
+    {
+      "id": "SG1",
+      "author": "八大山人文献馆",
+      "title": "安晚册逐页图文",
+      "edition": "甲戌册二十二图及题款钤印说明",
+      "level": "图文释录",
+      "url": "https://www.bdsrwxg.com/index.php?a=index&aid=104&c=View&m=home",
+      "note": "依页面次序录，个别印文含乱码。合装问题参MY1，猫页另见W01。",
+      "additional": ""
+    },
+    {
+      "id": "SG2",
+      "author": "八大山人文献馆所载报道",
+      "title": "奉新出土雪衲、傳綮二印",
+      "edition": "实物与印蜕资料",
+      "level": "图文报道",
+      "url": "https://www.bdsrwxg.com/index.php?a=index&aid=233&c=View&m=home",
+      "note": "原物尺寸与文献印蜕分列。实物照片不证明同文钤印来自同一印面。",
+      "additional": ""
+    },
+    {
+      "id": "FR1",
+      "author": "史密森尼国立亚洲艺术博物馆",
+      "title": "F1955.21a-n",
+      "edition": "弗利尔原册，馆藏旧站",
+      "level": "馆方记录",
+      "url": "https://asia-archive.si.edu/object/F1955.21a-n/",
+      "note": "用图片ID定位展布，编目时间为1688–89年。",
+      "additional": ""
+    },
+    {
+      "id": "FR2",
+      "author": "史密森尼国立亚洲艺术博物馆",
+      "title": "F1991.7a-s",
+      "edition": "弗利尔仿册，馆藏旧站",
+      "level": "馆方辨伪",
+      "url": "https://asia-archive.si.edu/object/F1991.7a-s/",
+      "note": "与MG2同一馆方资料。书画、对页印记及后跋分别记录。",
+      "additional": ""
+    },
+    {
+      "id": "FR3",
+      "author": "史密森尼国立亚洲艺术博物馆",
+      "title": "F1998.48",
+      "edition": "竹石小鸟图，馆藏旧站",
+      "level": "馆方辨伪",
+      "url": "https://asia-archive.si.edu/object/F1998.48/",
+      "note": "Label Text 指出现装右侧约三分之一为后补，只能按范围归属。",
+      "additional": ""
+    },
+    {
+      "id": "FR4",
+      "author": "安明远（Stephen D. Allee）受访",
+      "title": "专访美国弗利尔美术馆中国书画策展人安明远",
+      "edition": "《典藏·古美术》",
+      "level": "具名采访",
+      "url": "https://artouch.com/gumeishu/gumeishu_report/content-223594.html",
+      "note": "按编号确认1955年入藏册与对页分工，另有落花、丁香等局部。与馆录同一机构。",
+      "additional": ""
+    },
+    {
+      "id": "NK1",
+      "author": "南开大学艺术与美学研究院刊载",
+      "title": "八大山人《河上花图卷》序",
+      "edition": "2013年6月30日刊",
+      "level": "研究序文",
+      "url": "https://art.nankai.edu.cn/2013/0630/c11137a112361/page.htm",
+      "note": "含尺寸、纪年、自书歌、题跋、鉴藏印及入藏经过。",
+      "additional": ""
+    },
+    {
+      "id": "JR1",
+      "author": "饶宗颐",
+      "title": "八大山人《世说诗》解，兼记其甲子花鸟册",
+      "edition": "《中国文化研究所学报》第15期，1976年，第527–529页及图三",
+      "level": "作者论文",
+      "url": "https://www.cuhk.edu.hk/ics/journal/articles/v15p519.pdf#page=9",
+      "note": "以九开题诗和陈文希旧藏识别版本。与苏富比著录次序不同。",
+      "additional": ""
+    },
+    {
+      "id": "JC1",
+      "author": "高居翰（James Cahill）",
+      "title": "CLP 161，1986年南昌观展笔记",
+      "edition": "个人文稿网页，第35、41、45、50、58、72条",
+      "level": "亲见笔记",
+      "url": "https://www.jamescahill.info/the-writings-of-james-cahill/cahill-lectures-and-papers/75-clp-161-2005",
+      "note": "按网页自编号定位。区分本人观察、引述他人和事后补记。",
+      "additional": ""
+    },
+    {
+      "id": "XH1",
+      "author": "徐小青访萧鸿鸣",
+      "title": "两张《孤松图》的疑问",
+      "edition": "《世界新闻报》2009年8月20日，新浪转载",
+      "level": "具名采访",
+      "url": "https://news.sina.com.cn/c/2009-08-20/104418475418.shtml",
+      "note": "馆藏本为亲见，上海拍卖本据照片。馆长确认藏品未流失。",
+      "additional": ""
+    },
+    {
+      "id": "GD3",
+      "author": "中国嘉德图录，雅鉴转载",
+      "title": "牡丹蕉石图",
+      "edition": "2026年秋拍2705号",
+      "level": "拍卖图录转述",
+      "url": "https://www.artauctioner.com/web/auction/dL2641603100012",
+      "note": "驴屋人屋印与书画家印鉴款识取样出处，旧寄存不能计作现馆藏。",
+      "additional": ""
+    },
+    {
+      "id": "GS1",
+      "author": "香港苏富比",
+      "title": "个山杂画册",
+      "edition": "2026年10月8日3301号",
+      "level": "拍卖图录",
+      "url": "https://www.sothebys.com/en/buy/auction/2026/stroke-of-zen-an-exquisite-masterwork-of-miscellaneous-subjects-by-bada-shanren/ba-da-shan-ren-ge-shan-za-ce-bada-shanren-album-of",
+      "note": "据图录录九开款印。陈文希阶段由饶文另证，其他早期藏源仍需核对。",
+      "additional": ""
+    },
+    {
+      "id": "GM1",
+      "author": "网络异议，署名与原出处待核",
+      "title": "哈佛八大山人瓜月图的玄机",
+      "edition": "网络转载",
+      "level": "转载异议",
+      "url": "https://www.fanshouji.com/ha-fo-ba-da-shan-ren-gua-yue-tu-de-xuan-ji/",
+      "note": "只用于登记有待核验的三印异议，不能据此断定仿者。",
+      "additional": ""
+    },
+    {
+      "id": "FQ1",
+      "author": "付秋萌展览访谈",
+      "title": "王方宇与八大山人鉴定手稿",
+      "edition": "《典藏·古美术》",
+      "level": "手稿节录",
+      "url": "https://artouch.com/gumeishu/content-79059.html",
+      "note": "与W05同源。荷雁仿本与大风堂本对照，勿重复计作独立意见。",
+      "additional": ""
     }
   ],
   "additional": [
@@ -2195,6 +3210,18 @@
       "parent": "D0256",
       "title": "保利614号第五开，戊寅夏日款",
       "source": "PL1"
+    },
+    {
+      "id": "Q022-core",
+      "title": "馆方所指朱耷原画部分，现幅约三分之二",
+      "parent": "Q022",
+      "source": "FR3"
+    },
+    {
+      "id": "Q022-right",
+      "title": "现幅右侧约三分之一的补绘",
+      "parent": "Q022",
+      "source": "FR3"
     }
   ],
   "versions": [
@@ -2335,6 +3362,162 @@
       "title": "上海博物馆四屏中的猫石轴",
       "identity": "王文图4，壬申冬，161.8 × 42.2 cm，参见Q027",
       "source": "W01"
+    },
+    {
+      "id": "X24",
+      "title": "水仙卷（石涛跋本）",
+      "identity": "据谢稚柳同题文，石涛题跋涉及丁丑",
+      "source": "V08"
+    },
+    {
+      "id": "X25",
+      "title": "月光饼子图（北京文物商店本）",
+      "identity": "孙欣所称摹本，待核与《中国古代书画精品录》图55关系",
+      "source": "V23"
+    },
+    {
+      "id": "X26",
+      "title": "鳜鱼图（湖南省博物馆本）",
+      "identity": "孙欣所指版本，号与尺寸待核",
+      "source": "V23"
+    },
+    {
+      "id": "X27",
+      "title": "瓜果图（天津艺术博物馆本）",
+      "identity": "孙欣所指版本，待比有曝衣诗一件",
+      "source": "V23"
+    },
+    {
+      "id": "X28",
+      "title": "合作山水轴（辽宁省博物馆本）",
+      "identity": "孙欣指向1995年展品，不并辽宁文物商店本X05",
+      "source": "V23"
+    },
+    {
+      "id": "X29",
+      "title": "松竹梅三友图轴（傅申所论本）",
+      "identity": "孙欣引傅申，未定位到X06或X07",
+      "source": "V23"
+    },
+    {
+      "id": "X30",
+      "title": "大涤草堂图轴（傅申所论本）",
+      "identity": "孙欣转述，待与X04比对画面",
+      "source": "V23"
+    },
+    {
+      "id": "X31",
+      "title": "孤松图（上海拍卖本）",
+      "identity": "2009年媒体所指，照片送鉴",
+      "source": "XH1"
+    },
+    {
+      "id": "X32",
+      "title": "画鱼图轴（王方宇藏本）",
+      "identity": "甲戌八月廿六日，金冈图1",
+      "source": "JN1"
+    },
+    {
+      "id": "X33",
+      "title": "画鱼图轴（展卖会本）",
+      "identity": "金冈图2，展卖会图版",
+      "source": "JN1"
+    },
+    {
+      "id": "X34",
+      "title": "画鱼图轴（香港图集本）",
+      "identity": "香港开发公司图集所载",
+      "source": "JN1"
+    },
+    {
+      "id": "X35",
+      "title": "画鱼图轴（白龙山人题签本）",
+      "identity": "由商人借观的版本",
+      "source": "JN1"
+    },
+    {
+      "id": "X36",
+      "title": "睡鸟图轴",
+      "identity": "《神州国光集》第七集",
+      "source": "W08"
+    },
+    {
+      "id": "X37",
+      "title": "鱼图轴（壬午款）",
+      "identity": "《神州国光集》第九集《八大山人畫魚》待对款",
+      "source": "W08"
+    },
+    {
+      "id": "X38",
+      "title": "山水册（鲁岱旧藏）",
+      "identity": "商务印书馆1934年印本，十一幅",
+      "source": "W08"
+    },
+    {
+      "id": "X39",
+      "title": "湖石翠禽图轴（邵编本）",
+      "identity": "1958年《八大山人画集》图12，不径并C112",
+      "source": "W08"
+    },
+    {
+      "id": "X40",
+      "title": "蕉蝉图页（邵编本）",
+      "identity": "同书图19",
+      "source": "W08"
+    },
+    {
+      "id": "X41",
+      "title": "孔雀图（方印存疑本）",
+      "identity": "仅据王文转述，未核藏地与图号",
+      "source": "W08"
+    },
+    {
+      "id": "X42",
+      "title": "行书四箴轴（精品录本）",
+      "identity": "《中国古代书画精品录》图14，乙酉四月既望",
+      "source": "W08"
+    },
+    {
+      "id": "X43",
+      "title": "行书四箴（小字册本）",
+      "identity": "《艺苑掇英》第17期，乙酉四月既望",
+      "source": "W08"
+    },
+    {
+      "id": "X44",
+      "title": "曝衣遍天下轴",
+      "identity": "1986年《李初梨珍藏书画选》图41",
+      "source": "W08"
+    },
+    {
+      "id": "X45",
+      "title": "月光饼子图（精品录本）",
+      "identity": "《中国古代书画精品录》图55，待与X25比图",
+      "source": "W08"
+    },
+    {
+      "id": "X46",
+      "title": "东坡朝云图（新加坡竖本）",
+      "identity": "金冈图33，与台北横本分开",
+      "source": "JN1"
+    },
+    {
+      "id": "X47",
+      "title": "墨荷图",
+      "identity": "《艺苑遗珍》第四辑第4件，文称时在兰千山馆",
+      "source": "JN1"
+    },
+    {
+      "id": "X48",
+      "title": "山水图",
+      "identity": "《艺苑遗珍》第四辑八大部分第2件",
+      "source": "JN1"
+    },
+    {
+      "id": "X49",
+      "title": "松鹿图",
+      "identity": "《艺苑遗珍》第四辑八大部分第3件",
+      "source": "JN1"
     }
   ]
 }

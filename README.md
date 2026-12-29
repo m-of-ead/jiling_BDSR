@@ -1,6 +1,6 @@
 # 脊令 · 八大山人作品与流转档案
 
-**第四版 · 2026 年 12 月 29 日**　|　[查看图版与选题](docs/stories.md)　·　[整库下载](https://github.com/m-of-ead/jiling_BDSR/archive/refs/heads/main.zip)　·　[查证与限制](docs/evidence.md)　·　[30 组书法核查线索](data/calligraphy_leads.csv)
+**第五版 · 2026 年 12 月 29 日**　|　[查看图版与选题](docs/stories.md)　·　[整库下载](https://github.com/m-of-ead/jiling_BDSR/archive/refs/heads/main.zip)　·　[查证与限制](docs/evidence.md)　·　[30 组书法核查线索](data/calligraphy_leads.csv)
 
 **[真伪研究与逐件鉴定档案](authentication/README.md)** · [已有材料的作品与拍品](authentication/active.md) · [王方宇、钟银兰、杨仁恺](authentication/experts.md) · [人物生平与史料](biography/README.md)
 
@@ -10,19 +10,25 @@
 
 谁认为这件作品出自朱耷？依据是画面、题跋，还是印章？整册和单页的判断能否通用？本库把真伪鉴定列为与作品著录、收藏地点、市场流转并行的核心研究。每条材料保留适用版本、提出者、出处和待核问题。
 
+## [有多少作品具备足够的真迹证据？](authentication/studies/README.md)
+
+这次筛出 **4 件有确年、流传材料和研究支持的分期参照物**，另有 1 册可作区间对照。四件中，两件有明确的学者认可，另两件以学术采用为据。计数只在限定的研究范围内成立。尚未完成全球同物归并、私人收藏普查和逐件辨伪，不能由此推算真迹率。
+
+[卷十 27 篇](authentication/studies/volume10.md) · [王方宇图版索引](authentication/studies/wang.md) · [用印对照](authentication/studies/seals.md) · [原仿逐开看图](authentication/studies/zhang.md) · [分期参照](authentication/studies/standards.md) · [全表筛查](authentication/studies/screening.csv)
+
 ## 先查鉴定意见
 
-**405 条作品著录均已建档。** 10 条有针对该条目的作者意见，2 条只有分件涉及作者判断，20 条只有版本、著录等其他材料，373 条尚未录入专项材料。473 条拍卖记录另列，其中 12 条查到作者意见。以上包含支持、否定、保留及转述。馆方或拍卖行直接归名朱耷，仍需另查鉴定依据。
+**405 条作品著录均已建档。** 14 条有针对该条目的作者意见，3 条只有分件涉及作者判断，23 条只有版本、著录等其他材料，365 条尚未录入专项材料。473 条拍卖记录另列，其中 13 条查到作者意见。以上包含支持、否定、保留及转述。馆方或拍卖行直接归名朱耷，仍需另查鉴定依据。
 
 - [按作品、拍品或分件查](authentication/browse.md) · [按收藏机构看剩余工作](authentication/by_institution.csv) · [研究者索引](authentication/experts.md)
-- [94 条材料与原文位置](authentication/opinions.md) · [43 条来源与实读层级](authentication/sources.csv) · [后续优先核读的原页](authentication/README.md#下一轮先核哪些原页)
+- [137 条材料与原文位置](authentication/opinions.md) · [65 条来源与实读层级](authentication/sources.csv) · [后续优先核读的原页](authentication/README.md#下一轮先核哪些原页)
 - [《安晚册》猫页的争议](authentication/opinions.md#a013) · [柳孝旧藏十七开中哪九开有意见](authentication/opinions.md#a031) · [辛巳册与杨仁恺专文](authentication/opinions.md#a077)
 
 ## 作品与流转数据
 
 | 要查什么 | 目前可查 | 数据表 |
 | --- | ---: | --- |
-| 逐件鉴定与文献证据 | 48 条材料涉及作者判断，含同一件的不同意见 | [作品](authentication/works.csv) · [拍品](authentication/lots.csv) · [分件](authentication/components.csv) · [意见](authentication/opinions.csv) |
+| 逐件鉴定与文献证据 | 75 条材料涉及作者判断，含同一件的不同意见 | [作品](authentication/works.csv) · [拍品](authentication/lots.csv) · [分件](authentication/components.csv) · [意见](authentication/opinions.csv) |
 | 作品题名、年代、尺寸、所在地与馆号 | 405 条，含 53 条尚需比对或核实的线索 | [馆藏与著录明细](data/works.csv) |
 | 收藏地分布 | 11 个国家或地区、69 座城市、95 个藏所，包含待核地点 | [国家或地区](stats/by_country.csv) · [城市](stats/by_city.csv) · [机构](stats/by_institution.csv) |
 | 拍卖行、日期、拍号、估价、成交价 | 1981 至 2026 年间 473 条记录，涉及 50 个拍卖行名称 | [逐笔拍卖明细](data/auctions.csv) |
@@ -66,6 +72,6 @@
 - 用 Excel 或 Numbers 打开中文 CSV。导入时把馆号、拍品号、记录编号和拍卖日期设为文本，保留前导零及只有年份的日期。金额以币种基本单位计，空白表示缺失。
 - 开发可直接读取 [JSON 明细](data/json/)、[鉴定档案索引](authentication/index.json) 和 [分组统计](stats/summary.json)。用记录编号关联图像和关系表。完整预览路径相对于仓库根目录。
 - [统计边界和异常](docs/evidence.md) · [编目规则](docs/cataloguing.md) · [来源分布](stats/catalogue_sources.csv) · [历年市场研究的 29 条独立统计](data/market_benchmarks.csv)
-- 下载后在仓库根目录运行 `node tools/recount.mjs` 可复核关联、鉴定档案、金额、图像文件和表格。以原始著录 JSON 及 [研究记录](authentication/research.json) 为明细来源，修订后运行 `node tools/recount.mjs --write` 重建中文表及统计。修改版本时同步更新脚本的统计日期和本页数字。图录底表、图像来源底表、书法线索及研究说明须另行维护。
+- 下载后在仓库根目录运行 `node tools/recount.mjs` 可复核关联、鉴定档案、金额、图像文件和表格。以原始著录 JSON 及 [研究记录](authentication/research.json) 为明细来源，修订后运行 `node tools/recount.mjs --write` 重建中文表及统计。再执行 `node tools/studies.mjs --write` 同步分期参照与专题表。修改版本时同步更新脚本的统计日期和本页数字。图录底表、图像来源底表、书法线索及研究说明须另行维护。
 
 **收录范围**　公开可回查的阶段性记录。未完成全球私藏、全套出版物和各拍卖行历史档案的逐件普查。原始作者归属与公开鉴定意见分列。实物鉴定与未获原文的核读仍待推进。图像按发布页面分别记录权利说明，使用前请逐项核对。

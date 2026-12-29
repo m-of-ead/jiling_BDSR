@@ -1,21 +1,21 @@
 {
   "works": {
     "records": 405,
-    "directAuthor": 10,
-    "childOnly": 2,
-    "otherOnly": 20,
-    "none": 373
+    "directAuthor": 14,
+    "childOnly": 3,
+    "otherOnly": 23,
+    "none": 365
   },
   "lots": {
     "records": 473,
-    "directAuthor": 12,
+    "directAuthor": 13,
     "childOnly": 0,
-    "otherOnly": 4,
-    "none": 457
+    "otherOnly": 5,
+    "none": 455
   },
   "parts": {
-    "records": 143,
-    "directAuthor": 2,
+    "records": 145,
+    "directAuthor": 4,
     "childOnly": 0,
     "otherOnly": 14,
     "none": 127
@@ -28,54 +28,55 @@
     "none": 22
   },
   "comparisons": {
-    "records": 23,
-    "directAuthor": 21,
+    "records": 49,
+    "directAuthor": 43,
     "childOnly": 0,
-    "otherOnly": 2,
+    "otherOnly": 6,
     "none": 0
   },
-  "sources": 43,
-  "statements": 94,
+  "sources": 65,
+  "statements": 137,
   "byAxis": {
     "书目": 4,
     "仿者": 1,
-    "作者": 48,
-    "印鉴": 3,
+    "作者": 75,
+    "印鉴": 7,
     "受书人": 2,
     "名号": 1,
-    "断代": 4,
-    "版本": 21,
-    "范围": 1,
-    "著录": 2,
-    "装配": 7
+    "断代": 5,
+    "版本": 26,
+    "范围": 3,
+    "著录": 5,
+    "装配": 8
   },
   "authorChannels": {
     "书信转引": 1,
     "公报": 1,
     "匿名采访": 1,
-    "学术转述": 4,
+    "学术转述": 13,
     "手稿节录": 2,
     "拍卖图录转引": 1,
     "拍卖图录转述": 5,
     "拍卖方论证": 1,
     "拍卖方转述": 2,
     "本人回述": 2,
-    "署名研究": 19,
-    "署名评论": 3,
-    "转载异议": 1,
+    "署名研究": 30,
+    "署名评论": 7,
+    "转载异议": 2,
     "馆方录跋": 1,
     "馆方改定": 1,
     "馆方转引": 1,
-    "馆方辨伪": 2
+    "馆方辨伪": 4
   },
-  "authorGroups": 25,
+  "authorGroups": 38,
   "byResearcher": {
     "王方宇": {
-      "statements": 33,
-      "author": 22,
-      "groups": 6,
+      "statements": 46,
+      "author": 28,
+      "groups": 7,
       "channels": {
         "书信转引": 1,
+        "学术转述": 6,
         "手稿节录": 2,
         "拍卖图录转引": 1,
         "拍卖图录转述": 2,

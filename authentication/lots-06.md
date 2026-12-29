@@ -625,11 +625,12 @@
 
 [2026-10-08 / 苏富比 / 拍号 3301 / 画禅·八大山人个山杂画册](https://www.sothebys.com/en/buy/auction/2026/stroke-of-zen-an-exquisite-masterwork-of-miscellaneous-subjects-by-bada-shanren/ba-da-shan-ren-ge-shan-za-ce-bada-shanren-album-of)　1684 / 册页九开 / 24 × 37.8 cm
 
-**未录专项意见**　原表标记「本人」 / 拍卖行页面 / GS / MKT007 / 同件重拍 D0190
+**有支持意见**　原表标记「本人」 / 拍卖行页面 / GS / MKT007 / 同件重拍 D0190
 
 分件　[MKT007-01](components-02.md#entry-mkt007-01) · [MKT007-02](components-02.md#entry-mkt007-02) · [MKT007-03](components-02.md#entry-mkt007-03) · [MKT007-04](components-02.md#entry-mkt007-04) · [MKT007-05](components-02.md#entry-mkt007-05) · [MKT007-06](components-02.md#entry-mkt007-06) · [MKT007-07](components-02.md#entry-mkt007-07) · [MKT007-08](components-02.md#entry-mkt007-08) · [MKT007-09](components-02.md#entry-mkt007-09)
 
-先核拍卖原页与图版、拍号、递藏及同物重拍。
+- [A124](opinions.md#a124)　饶宗颐（作者，署名研究）　将题画诗与画册合论，按八大作品释读。 旧文指认的是陈藏九开。早期藏源有异，不替拍卖方其他断语背书。
+- [A125](opinions.md#a125)　王方宇（著录，署名研究）　同册可见个山署款与八大山人白文方印。 与北京六开另记，方印不归屐形印。
 
 <a id="entry-i0114"></a>
 
@@ -657,9 +658,9 @@
 
 [2026-11-25 / 中国嘉德 / 拍号 2705 / 大观—中国书画珍品之夜·古代](https://amma.artron.net/observation_shownews.php?newid=1156000)　1683 / 立轴 / 117×64cm
 
-**未录专项意见**　原表标记「本人」 / 报道或汇编
+**有研究线索**　原表标记「本人」 / 报道或汇编
 
-先核拍卖原页与图版、拍号、递藏及同物重拍。
+- [A126](opinions.md#a126)　嘉德拍卖图录（印鉴，拍卖图录转述）　引《中国书画家印鉴款识》第270页印46、款51。 先核原页及旧寄存记录。
 
 <a id="entry-d0280"></a>
 
