@@ -1,4 +1,5 @@
 // 在仓库根目录运行 node tools/recount.mjs 。传入 --write 可由 JSON 重新导出表格。
+import {build} from './attribution.mjs'
 import {readFileSync, writeFileSync} from 'node:fs'
 import {createHash} from 'node:crypto'
 import {fileURLToPath} from 'node:url'
@@ -193,23 +194,24 @@ const columns={
   "chart_url": "原图链接",
   "rank": "组内名次"
 }
-const render=(D,R,B)=>{
-let lab=columns,files={};
+const render=(D,R,B,A)=>{
+let lab={...columns,research_status:'鉴定研究进度',author_refs:'本条作者意见编号',other_refs:'其他研究材料编号',child_refs:'仅属分件的材料编号',dossier:'鉴定档案路径'},files={}
+for(let [name,content] of Object.entries(A.out))files['authentication/'+name]=content
 function write(path,rows,sort,opts={}){let cols=sort?sort.split(' '):Object.keys(rows[0]);let header=cols.map(k=>opts[k]||lab[k]);if(header.includes(undefined)||new Set(header).size!=cols.length||rows.some(x=>Object.keys(x).some(k=>!cols.includes(k))))throw Error(path);files[path+'.csv']=csv(rows,cols).replace(cols.join(','),header.join(','));}
-write('data/works',D.works,'id title country city institution accession date format dimensions coverage attribution other_title catalogue_ref candidates source_type source_url note subject_hint image_count preview image_url')
-write('data/auctions',D.sales,'id title sale_date year house city sale lot currency price price_type hammer low high reported_cny status attribution creation_date format dimensions group_id source_type source_url note city_evidence subject_hint image_count preview image_url')
+write('data/works',A.attach(D.works),'id title country city institution accession date format dimensions coverage attribution other_title catalogue_ref candidates source_type source_url note subject_hint image_count preview image_url research_status author_refs other_refs child_refs dossier')
+write('data/auctions',A.attach(D.sales),'id title sale_date year house city sale lot currency price price_type hammer low high reported_cny status attribution creation_date format dimensions group_id source_type source_url note city_evidence subject_hint image_count preview image_url research_status author_refs other_refs child_refs dossier')
 write('data/images',D.images)
 write('data/taipei_review',D.review,null,{status:'复核结论',evidence:'鉴定意见及限制',source_url:'馆方原目'})
 write('data/review_queue_v3',D.leads3,null,{city:'文献所涉城市',institution:'文献所涉藏所或出借人',country:'文献所涉国家或地区'})
 write('data/relationships',D.links)
-write('data/components',D.parts)
+write('data/components',A.attach(D.parts,x=>x.part_id))
 write('data/redirects',D.redirects)
 write('data/market_works',D.history)
-write('data/market_components',D.mparts)
+write('data/market_components',A.attach(D.mparts,x=>x.object_id+'-'+String(x.leaf).padStart(2,'0')))
 write('data/market_benchmarks',B,null,{currency:'报道币种'})
 for(let [k,v] of Object.entries({by_institution:'locations',by_country:'countries',by_city:'cities',price_by_basis:'prices',auction_by_currency:'currency',auction_by_year:'years',auction_by_house:'houses',price_by_year:'by_year_price',auction_by_city:'by_city_market',catalogue_sources:'by_source',prices_ranked:'ranking'}))write('stats/'+k,R[v])
 for(let [k,v] of Object.entries({works:D.works,auctions:D.sales,images:D.images,components:D.parts,redirects:D.redirects,market_works:D.history,market_components:D.mparts,taipei_review:D.review,review_queue_v3:D.leads3,relationships:D.links,market_benchmarks:B})) files['data/json/'+k+'.json']='[\n'+v.map(x=>JSON.stringify(x)).join(',\n')+'\n]\n'
-let {ranking,...summary}=R;files['stats/summary.json']=JSON.stringify(summary,null,2)+'\n'
+let {ranking,...summary}=R;files['stats/summary.json']=JSON.stringify({...summary,authentication:A.stats},null,2)+'\n'
 return files}
 const verification=validate(input)
 for(const img of input.images.filter(x=>x.file)){
@@ -218,10 +220,11 @@ for(const img of input.images.filter(x=>x.file)){
  if(actual!==img.git_blob_sha) throw Error('图版标识不符 '+img.file)
 }
 const summary=summarize(input)
-const generated=render(input,summary,benchmarks)
+const A=build(input,JSON.parse(readFileSync('authentication/research.json','utf8')))
+const generated=render(input,summary,benchmarks,A)
 for(const [path,value] of Object.entries(generated)) {
  if(path.startsWith('data/json/')) continue
  if(process.argv.includes('--write'))writeFileSync(path,value)
  else if (readFileSync(path,'utf8').replaceAll('\r\n','\n')!==value.replaceAll('\r\n','\n'))throw Error('需重建 '+path)
 }
-console.log({verification,summary:summary.stats})
+console.log({verification,summary:summary.stats,authentication:A.stats})

@@ -1,0 +1,105 @@
+{
+  "works": {
+    "records": 405,
+    "directAuthor": 10,
+    "childOnly": 2,
+    "otherOnly": 20,
+    "none": 373
+  },
+  "lots": {
+    "records": 473,
+    "directAuthor": 12,
+    "childOnly": 0,
+    "otherOnly": 4,
+    "none": 457
+  },
+  "parts": {
+    "records": 143,
+    "directAuthor": 2,
+    "childOnly": 0,
+    "otherOnly": 14,
+    "none": 127
+  },
+  "queue": {
+    "records": 26,
+    "directAuthor": 3,
+    "childOnly": 0,
+    "otherOnly": 1,
+    "none": 22
+  },
+  "comparisons": {
+    "records": 23,
+    "directAuthor": 21,
+    "childOnly": 0,
+    "otherOnly": 2,
+    "none": 0
+  },
+  "sources": 43,
+  "statements": 94,
+  "byAxis": {
+    "书目": 4,
+    "仿者": 1,
+    "作者": 48,
+    "印鉴": 3,
+    "受书人": 2,
+    "名号": 1,
+    "断代": 4,
+    "版本": 21,
+    "范围": 1,
+    "著录": 2,
+    "装配": 7
+  },
+  "authorChannels": {
+    "书信转引": 1,
+    "公报": 1,
+    "匿名采访": 1,
+    "学术转述": 4,
+    "手稿节录": 2,
+    "拍卖图录转引": 1,
+    "拍卖图录转述": 5,
+    "拍卖方论证": 1,
+    "拍卖方转述": 2,
+    "本人回述": 2,
+    "署名研究": 19,
+    "署名评论": 3,
+    "转载异议": 1,
+    "馆方录跋": 1,
+    "馆方改定": 1,
+    "馆方转引": 1,
+    "馆方辨伪": 2
+  },
+  "authorGroups": 25,
+  "byResearcher": {
+    "王方宇": {
+      "statements": 33,
+      "author": 22,
+      "groups": 6,
+      "channels": {
+        "书信转引": 1,
+        "手稿节录": 2,
+        "拍卖图录转引": 1,
+        "拍卖图录转述": 2,
+        "本人回述": 2,
+        "署名研究": 14
+      }
+    },
+    "钟银兰": {
+      "statements": 3,
+      "author": 2,
+      "groups": 2,
+      "channels": {
+        "拍卖图录转述": 1,
+        "拍卖方转述": 1
+      }
+    },
+    "杨仁恺": {
+      "statements": 6,
+      "author": 3,
+      "groups": 3,
+      "channels": {
+        "学术转述": 2,
+        "拍卖图录转述": 1
+      }
+    }
+  }
+}

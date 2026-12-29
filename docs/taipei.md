@@ -2,6 +2,10 @@
 
 [作品库](../README.md) · [十件逐项复核表](../data/taipei_review.csv) · [两册原图与分件号](albums.md) · [新增记录](research_v3.md)
 
+[全库鉴定档案](../authentication/README.md) · [C055 辛巳册](../authentication/works-04.md#entry-c055) · [C056 传綮册](../authentication/works-04.md#entry-c056) · [C064 黄庭经](../authentication/works-04.md#entry-c064)
+
+**杨仁恺是否认同王方宇对辛巳本的判断，仍待核实。** 《八大山人研究大系》卷十[目录](https://qsshc.mond.jp/cpaint/china26bada.html)载有他讨论《辛巳花鸟画册》真赝的专文。须核原文所指旧藏、图版与款识，才能判断与台北本的关系。[李敖信中转引的王氏意见](../authentication/opinions.md#a077)与[杨氏篇目线索](../authentication/opinions.md#a078)分别记录。
+
 **如果讲朱耷出家后的绘画，请选有己亥年款的《传綮写生册》。** 书格题作《八大山人写生册》的十二开本有明确的作者争议。两册画的都是芋、水仙、芙蓉，也不能据此连成同一人四十二年的画风变化史。此前的对比说法撤回。
 
 | 识别依据 | [《清傳綮寫生　冊》](https://digitalarchive.npm.gov.tw/Collection/Detail?dep=P&id=4734) | [《清朱耷寫生　冊》](https://digitalarchive.npm.gov.tw/Collection/Detail/29856?dep=P) |
