@@ -4,6 +4,8 @@
 
 **[真伪研究与逐件鉴定档案](authentication/README.md)** · [已有材料的作品与拍品](authentication/active.md) · [王方宇、钟银兰、杨仁恺](authentication/experts.md) · [人物生平与史料](biography/README.md)
 
+**[朱耷的名号与用印](names-seals/README.md)** · [姓名、僧名与花押](names-seals/names.md) · [印文与注音](names-seals/seals.md) · [看印迹](names-seals/gallery.md) · [逐件查款印](names-seals/works.md)
+
 [台北故宫十件的作者归属](docs/taipei.md) · [逐件复核表](data/taipei_review.csv) · [第三版查漏](docs/research_v3.md) · [26 条另列线索](data/review_queue_v3.csv)
 
 [两册《写生册》逐页对照](docs/albums.md)　·　[第二版考证](docs/research_v2.md)　·　[89 条变动记录](docs/changes_v2.csv)　·　[旧编号查询](data/redirects.csv)
