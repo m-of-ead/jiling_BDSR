@@ -2,6 +2,8 @@
 
 **第五版 · 2026 年 12 月 29 日**　|　[查看图版与选题](docs/stories.md)　·　[整库下载](https://github.com/m-of-ead/jiling_BDSR/archive/refs/heads/main.zip)　·　[查证与限制](docs/evidence.md)　·　[30 组书法核查线索](data/calligraphy_leads.csv)
 
+**[上博「大音希声」现场七图与补证](exhibitions/shanghai-2026/README.md)** · [宗族](exhibitions/shanghai-2026/family.md) · [款署与用印](exhibitions/shanghai-2026/marks.md) · [十组图像对照](exhibitions/shanghai-2026/comparisons.md) · [重点展品核查](exhibitions/shanghai-2026/review.md)
+
 **[真伪研究与逐件鉴定档案](authentication/README.md)** · [已有材料的作品与拍品](authentication/active.md) · [王方宇、钟银兰、杨仁恺](authentication/experts.md) · [人物生平与史料](biography/README.md)
 
 **[朱耷的名号与用印](names-seals/README.md)** · [姓名、僧名与花押](names-seals/names.md) · [印文与注音](names-seals/seals.md) · [看印迹](names-seals/gallery.md) · [逐件查款印](names-seals/works.md)
