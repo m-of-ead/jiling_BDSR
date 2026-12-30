@@ -4,11 +4,9 @@
 
 [按印逐条筛选](impressions.csv) · [原鉴定档案互查](crosswalk.csv)
 
-[按印逐条筛选](impressions.csv) · [原鉴定档案互查](crosswalk.csv)
-
 每一行指向一件作品或一个可以单独查看的位置。列出可辨的署款、手写花押和归在作者名下的印。空栏只表示此次未录。原文中的异体字在表中按读法提示，[可复制转录](works.csv)与[逐印数据](impressions.csv)另存。
 
-[传綮写生](#grp-c056)　·　[个山小像](#grp-gs)　·　[癸年花鸟](#grp-gn83)　·　[个山杂画](#grp-i0068)　·　[安晚册](#grp-q034)　·　[山青水碧鸟语花香](#grp-i0024)　·　[辛巳写生册](#grp-c055)　·　[其他作品](#grp-work)　·　[北京故宫书法](#grp-letters)　·　[台湾藏品](#grp-tw)　·　[南昌藏品](#grp-mem)
+[传綮写生](#grp-c056)　·　[个山小像](#grp-gs)　·　[癸年花鸟](#grp-gn83)　·　[个山杂画](#grp-i0068)　·　[安晚册](#grp-q034)　·　[山青水碧鸟语花香](#grp-i0024)　·　[辛巳写生册](#grp-c055)　·　[其他作品](#grp-work)　·　[北京故宫书法](#grp-letters)　·　[台湾藏品](#grp-tw)　·　[南昌藏品](#grp-mem)　·　[香橼佛手与瓜饼图](#supplement)
 
 <a id="grp-c056"></a>
 
@@ -247,3 +245,12 @@
 | <a id="e137"></a>**E137** 椿鹿图<br>[原录](https://www.bdsrwxg.com/index.php?a=index&aid=477&c=View&m=home) · [档案](../authentication/works-02.md#entry-q090) | — | 八大山人、何园 | 按题名、藏所和尺寸对合。178×83.5厘米 |
 | <a id="e138"></a>**E138** 墨荷图轴<br>[原录](https://www.bdsrwxg.com/index.php?a=index&aid=477&c=View&m=home) · [档案](../authentication/works-04.md#entry-c045) | — | 可得神仙、八大山人、何园 | 按题名、藏所和尺寸对合。178×92厘米 |
 | <a id="e139"></a>**E139** 葡萄大石<br>[原录](https://www.bdsrwxg.com/index.php?a=index&aid=477&c=View&m=home) · [档案](../authentication/works-04.md#entry-c046) | — | 八大山人、可得神仙 | 按题名、藏所和尺寸对合。181.5×49厘米 |
+
+<a id="supplement"></a>
+
+## 两件作品的款印补录
+
+| 作品与原录 | 款署 | 作者用印对照 | 位置和限制 |
+| --- | --- | --- | --- |
+| <a id="e140"></a>**E140** 香橼佛手 · D0233<br>[拍品释文](https://cn.thevalue.com/articles/poly-auction-beijing-2021-autumn-chinese-classical-painting-result-orchid-pavilion-preface) · [图](https://www.bdsrwxg.com/uploads/allimg/20260512/1-26051216295RE.png) · [档案](../authentication/lots-05.md#entry-d0233) | 八大山人 | [不买山](seals.md#s57)、[可得神仙](seals.md#s33) | 题首右上朱文，署款下白文。左下长印归唐云。拍卖资料指王方宇、班宗华书第 248 页，见[图签对读](../exhibitions/shanghai-2026/appendix.md#b433)。 |
+| <a id="e141"></a>**E141** 瓜饼图 · WXGB<br>[无锡博物院](https://www.wxmuseum.cn/News/Details/645e63ef-8b9a-411b-9ae2-065e4bd6d8cb) · [《无锡文博》封面索引](https://www.wxmuseum.cn/StaticFile/pdfviewer/PDF/201401.pdf#page=81) | 未录 | [鰕䱉篇轩](seals.md#s27)、[驴屋人屋](seals.md#s52)，均白文 | 馆文同时列陶氏澂怀馆供养，未逐印标印主。前两文按已知字头对读，第三方另存。2013 年第 3 期封面为图源线索。与无锡《杂画册》关系未明。 |

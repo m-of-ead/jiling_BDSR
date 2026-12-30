@@ -1,6 +1,6 @@
 # 朱耷的名号与用印
 
-脊令 · 八大山人研究　｜　2026 年 12 月 29 日　｜　[返回作品库](../README.md) · [人物生平](../biography/README.md)
+脊令 · 八大山人研究　｜　2026 年 12 月 30 日　｜　[返回作品库](../README.md) · [人物生平](../biography/README.md)
 
 **署名是“个山”，盖的却是“八大山人”。这幅画到底该放在哪一年？**
 
@@ -11,8 +11,9 @@
 | 想查什么 | 从这里开始 |
 | --- | --- |
 | 在古籍或画上见到一个称呼 | [姓名与谱名](names.md#identity) · [僧名和自署](names.md#signed) · [友人称呼](names.md#others) · [斋堂](names.md#rooms) · [花押](names.md#marks) · [误归与异读](names.md#disputed) |
-| 想认一枚印 | [56 个检索字头与注音](seals.md) · [19 处原作局部](gallery.md) · [45 张印蜕链接](plates.md#imprints) |
-| 想找哪件画上有这枚印 | [139 条作品和位置记录](works.md) · [逐印查找](impressions.csv) · [与真伪档案互查](crosswalk.csv) |
+| 追查《大音希声》第 622 页起的附录 | [版本、书影与校读](../exhibitions/shanghai-2026/appendix.md) · [上博展板的 66 个款署样本](../exhibitions/shanghai-2026/signature-samples.csv) · [另源印图的 83 个题签](plate-register.csv) |
+| 想认一枚印 | [57 个检索字头与注音](seals.md) · [19 处原作局部](gallery.md) · [45 张印蜕链接](plates.md#imprints) |
+| 想找哪件画上有这枚印 | [141 条作品和位置记录](works.md) · [逐印查找](impressions.csv) · [与真伪档案互查](crosswalk.csv) |
 | 印文里的典故 | [技止此身或技止此耳、学学半、虾鳝篇轩](research.md#allusions) |
 | 想知道这枚印能否帮助断代 | [两方实物与屐形印分式](plates.md) · [印谱编号、误释及改年](research.md) · [画作归属与学者意见](../authentication/studies/seals.md) |
 | 查生平及生僻字 | [人物传记](../biography/README.md) · [谱名、诗题原字和注音](names.md#rare) · [家族字表](../biography/sources.md#glyphs) |
@@ -51,8 +52,8 @@
 | 本次整理 | 查表时要留意 |
 | --- | --- |
 | [名号与异文](names.csv) | 120 条分类记录，共 119 个检索词。“何园”分见名款与园名两组。含 45 条误归、异读或待核词，另含他称、寺院、花押等。不能概括为 119 个别号。 |
-| [印文索引](seals.csv) · [待核词](pending.csv) | 56 个字头含 53 个在作品记录里可检的写法、奉新传綮石印，以及萧疏澹远、藞苴两项补目。异读有分列。 |
-| [作品与题跋](works.csv) · [逐印表](impressions.csv) | 51 个作品或对照编号，细分 139 条。229 条印记释录中，222 条可以按文字检索，另 7 条有缺字、释读存疑或只见形制。重钤说明沿用原著录。 |
+| [印文索引](seals.csv) · [待核词](pending.csv) | 57 个字头含 54 个在作品记录里可检的写法、奉新传綮石印，以及萧疏澹远、藞苴两项补目。异读有分列。 |
+| [作品与题跋](works.csv) · [逐印表](impressions.csv) | 53 个作品或对照编号，细分 141 条。233 条印记释录中，226 条可以按文字检索，另 7 条有缺字、释读存疑或只见形制。重钤说明沿用原著录。 |
 | [印蜕](plates.csv) · [印式与实物](variants.csv) · [局部坐标](details.csv) | J01–J45 为网页图次。W、FX 共 15 条，包含同一印的不同状态。19 处局部图可返回原作预览。 |
 | [鉴定档案对照](crosswalk.csv) | 原有 141 条释录中，127 条可对应本专题位置，含缺字和疑读。其余 14 条保留原出处。不同著录重复出现时不能再多算一方印。 |
 

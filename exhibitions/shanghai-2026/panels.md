@@ -1,6 +1,6 @@
 # 上博现场｜七张展板照片释读
 
-[专题首页](README.md) · [展品与轮换](catalogue.md) · [宗族](family.md) · [用印和署款](marks.md) · [影响图](comparisons.md)
+[专题首页](README.md) · [展品与轮换](catalogue.md) · [宗族](family.md) · [用印和署款](marks.md) · [第 622 页起的附录与逐格索引](appendix.md) · [影响图](comparisons.md)
 
 底本为观展者提供的 7 张现场照片。以下正文依现场照片转录，合并版面折行。引文中的标点和用语从原板。图表用表格重排，图像识读、研究者解释和补查内容另列。原照未随文字公开上传。
 

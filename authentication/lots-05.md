@@ -123,7 +123,9 @@
 
 **未录专项意见**　原表标记「本人」 / 雅昌指数
 
-先核拍卖原页与图版、拍号、递藏及同物重拍。
+[北京保利专场记录](https://cn.thevalue.com/articles/poly-auction-beijing-2021-autumn-chinese-classical-painting-result-orchid-pavilion-preface)记拍号 2068，纸本水墨，25 × 38.5 厘米，唐云旧藏。估价 800 万至 1,000 万元，落槌 1,140 万元，报道成交 1,311 万元。三项数据分别存放，价格不参与鉴定。
+
+[看拍品图](https://www.bdsrwxg.com/uploads/allimg/20260512/1-26051216295RE.png) · [保利撰文](https://www.bdsrwxg.com/index.php?a=index&aid=210&c=View&m=home) · [逐印 E140](../names-seals/works.md#e140) · [与“不买山”图签对读](../exhibitions/shanghai-2026/appendix.md#b433)。题首“不买山”、款下“可得神仙”，另列唐云鉴藏印。所引第 248 页的样本出处有待原书复核。
 
 <a id="entry-d0234"></a>
 
